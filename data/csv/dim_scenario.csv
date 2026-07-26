@@ -1,0 +1,4 @@
+scenario_id,scenario_sort,scenario_description
+Base,1,"Management case: recovers from H1 renewal losses, rebuilds services utilization, and enters FY2027 with measured sales and delivery hiring."
+Upside,2,"Commercial execution case: stronger enterprise bookings, better renewal save rate, faster implementation starts, and lower cloud unit cost."
+Downside,3,"Risk case: weaker pipeline conversion, elevated churn, services start-date delays, and heavier contractor mix to protect customer delivery."

@@ -1,0 +1,17 @@
+scenario_id,metric,bridge_order,bridge_item,amount_usd
+Downside,"Adjusted EBITDA",1,"Base FY2027 adjusted EBITDA",32442385.89
+Downside,"Adjusted EBITDA",2,"Gross profit impact",-20785306.19
+Downside,"Adjusted EBITDA",3,"Opex and hiring impact",12758020.91
+Downside,"Adjusted EBITDA",4,"Scenario FY2027 adjusted EBITDA",24415100.61
+Downside,Revenue,1,"Base FY2027 revenue",195667922.4
+Downside,Revenue,2,"Subscription ARR, pricing, and churn",-19762527.06
+Downside,Revenue,3,"Services backlog, starts, and utilization",-2758286.46
+Downside,Revenue,4,"Scenario FY2027 revenue",173147108.88
+Upside,"Adjusted EBITDA",1,"Base FY2027 adjusted EBITDA",32442385.89
+Upside,"Adjusted EBITDA",2,"Gross profit impact",13090877.32
+Upside,"Adjusted EBITDA",3,"Opex and hiring impact",-6262370.31
+Upside,"Adjusted EBITDA",4,"Scenario FY2027 adjusted EBITDA",39270892.9
+Upside,Revenue,1,"Base FY2027 revenue",195667922.4
+Upside,Revenue,2,"Subscription ARR, pricing, and churn",12229504.95
+Upside,Revenue,3,"Services backlog, starts, and utilization",1710159.89
+Upside,Revenue,4,"Scenario FY2027 revenue",209607587.24

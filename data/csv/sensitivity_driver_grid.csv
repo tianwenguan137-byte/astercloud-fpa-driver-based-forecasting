@@ -1,0 +1,16 @@
+sensitivity_id,new_arr_bookings_multiplier,churn_multiplier,sensitivity_label
+B90_C85,0.9,0.85,-10% bookings / -15% churn
+B90_C100,0.9,1,-10% bookings / 0% churn
+B90_C115,0.9,1.15,-10% bookings / 15% churn
+B95_C85,0.95,0.85,-5% bookings / -15% churn
+B95_C100,0.95,1,-5% bookings / 0% churn
+B95_C115,0.95,1.15,-5% bookings / 15% churn
+B100_C85,1,0.85,0% bookings / -15% churn
+B100_C100,1,1,0% bookings / 0% churn
+B100_C115,1,1.15,0% bookings / 15% churn
+B105_C85,1.05,0.85,5% bookings / -15% churn
+B105_C100,1.05,1,5% bookings / 0% churn
+B105_C115,1.05,1.15,5% bookings / 15% churn
+B110_C85,1.1,0.85,10% bookings / -15% churn
+B110_C100,1.1,1,10% bookings / 0% churn
+B110_C115,1.1,1.15,10% bookings / 15% churn

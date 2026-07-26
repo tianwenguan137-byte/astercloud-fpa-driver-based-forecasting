@@ -1,0 +1,4 @@
+segment,gross_churn_annual_pct,contraction_annual_pct,organic_expansion_annual_pct,pricing_uplift_annual_pct,renewal_month_weight
+Enterprise,0.033,0.011,0.035,0.024,0.46
+Mid-Market,0.052,0.017,0.026,0.022,0.36
+SMB,0.083,0.024,0.017,0.016,0.18

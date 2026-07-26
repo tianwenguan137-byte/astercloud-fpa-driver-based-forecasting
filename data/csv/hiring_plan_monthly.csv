@@ -1,0 +1,65 @@
+planned_start_month,department_id,region_id,planned_hires,avg_annual_salary_usd,hiring_reason
+2026-07-01,D04,R01,1.92,148480,Backfill sales capacity after H1 hiring delay
+2026-07-01,D04,R02,1.32,122880,Backfill sales capacity after H1 hiring delay
+2026-07-01,D04,R03,2.04,140800,Backfill sales capacity after H1 hiring delay
+2026-07-01,D04,R04,0.72,104960,Backfill sales capacity after H1 hiring delay
+2026-08-01,D03,R01,1.08,134560,Implementation backlog coverage
+2026-08-01,D03,R02,1.12,111360,Implementation backlog coverage
+2026-08-01,D03,R03,1.24,127600,Implementation backlog coverage
+2026-08-01,D03,R04,0.56,95120,Implementation backlog coverage
+2026-09-01,D06,R01,3.36,169360,Platform reliability roadmap
+2026-09-01,D06,R02,1.76,140160,Platform reliability roadmap
+2026-09-01,D06,R03,1.92,160600,Platform reliability roadmap
+2026-09-01,D06,R04,0.96,119720,Platform reliability roadmap
+2026-10-01,D02,R01,0.9,120640,Customer support renewal coverage
+2026-10-01,D02,R02,0.72,99840,Customer support renewal coverage
+2026-10-01,D02,R03,1.02,114400,Customer support renewal coverage
+2026-10-01,D02,R04,0.36,85280,Customer support renewal coverage
+2026-11-01,D05,R01,0.62,129920,Demand-generation coverage
+2026-11-01,D05,R02,0.5,107520,Demand-generation coverage
+2026-11-01,D05,R03,0.64,123200,Demand-generation coverage
+2026-11-01,D05,R04,0.24,91840,Demand-generation coverage
+2027-01-01,D04,R01,3.2,153120,FY2027 AOP sales hiring wave
+2027-01-01,D04,R02,2.2,126720,FY2027 AOP sales hiring wave
+2027-01-01,D04,R03,3.4,145200,FY2027 AOP sales hiring wave
+2027-01-01,D04,R04,1.2,108240,FY2027 AOP sales hiring wave
+2027-02-01,D03,R01,2.16,138040,Services delivery capacity
+2027-02-01,D03,R02,2.24,114240,Services delivery capacity
+2027-02-01,D03,R03,2.48,130900,Services delivery capacity
+2027-02-01,D03,R04,1.12,97580,Services delivery capacity
+2027-03-01,D06,R01,4.2,175160,Product investment
+2027-03-01,D06,R02,2.2,144960,Product investment
+2027-03-01,D06,R03,2.4,166100,Product investment
+2027-03-01,D06,R04,1.2,123820,Product investment
+2027-04-01,D02,R01,1.2,124120,Renewal support
+2027-04-01,D02,R02,0.96,102720,Renewal support
+2027-04-01,D02,R03,1.36,117700,Renewal support
+2027-04-01,D02,R04,0.48,87740,Renewal support
+2027-05-01,D07,R01,0.5,136880,Finance scale
+2027-05-01,D07,R02,0.7,113280,Finance scale
+2027-05-01,D07,R03,0.56,129800,Finance scale
+2027-05-01,D07,R04,0.24,96760,Finance scale
+2027-06-01,D10,R01,0.5,140360,Internal systems scale
+2027-06-01,D10,R02,0.64,116160,Internal systems scale
+2027-06-01,D10,R03,0.62,133100,Internal systems scale
+2027-06-01,D10,R04,0.24,99220,Internal systems scale
+2027-07-01,D04,R01,1.92,155440,Second-half enterprise coverage
+2027-07-01,D04,R02,1.32,128640,Second-half enterprise coverage
+2027-07-01,D04,R03,2.04,147400,Second-half enterprise coverage
+2027-07-01,D04,R04,0.72,109880,Second-half enterprise coverage
+2027-08-01,D03,R01,1.62,139200,Second-half implementation wave
+2027-08-01,D03,R02,1.68,115200,Second-half implementation wave
+2027-08-01,D03,R03,1.86,132000,Second-half implementation wave
+2027-08-01,D03,R04,0.84,98400,Second-half implementation wave
+2027-09-01,D06,R01,2.52,177480,Roadmap support
+2027-09-01,D06,R02,1.32,146880,Roadmap support
+2027-09-01,D06,R03,1.44,168300,Roadmap support
+2027-09-01,D06,R04,0.72,125460,Roadmap support
+2027-10-01,D05,R01,0.93,132240,Pipeline acceleration
+2027-10-01,D05,R02,0.75,109440,Pipeline acceleration
+2027-10-01,D05,R03,0.96,125400,Pipeline acceleration
+2027-10-01,D05,R04,0.36,93480,Pipeline acceleration
+2027-11-01,D08,R01,0.56,129920,People operations coverage
+2027-11-01,D08,R02,0.6,107520,People operations coverage
+2027-11-01,D08,R03,0.6,123200,People operations coverage
+2027-11-01,D08,R04,0.24,91840,People operations coverage

@@ -1,0 +1,6 @@
+event_id,event_month,event_name,affected_area,description
+EVT-01,2026-04-01,Enterprise renewal loss,Subscription ARR,First inherited reporting-project churn event; lowers the June close ARR base used by the rolling forecast.
+EVT-02,2026-06-01,Second enterprise renewal loss,Subscription ARR,Second inherited churn event; management case requires stronger retention execution in FY2027.
+EVT-03,2026-07-01,Implementation start-date slippage,Services backlog and revenue timing,Downside scenario delays delivery starts and forces more contractor mix to protect customer commitments.
+EVT-04,2026-09-01,Cloud unit-cost renegotiation flows through plan,Subscription gross margin,Base and Upside scenarios carry forward the May 2026 cloud commitment savings from the first project.
+EVT-05,2027-01-01,FY2027 AOP growth investment,"Sales, services, and product headcount","AOP case funds sales capacity, implementation capacity, and product investment, with explicit EBITDA trade-offs."

@@ -1,0 +1,15 @@
+check_order,check_name,difference,tolerance,status,fix_location
+1,"Forecast horizon has 18 months for each scenario",0.0,0.0,PASS,v_forecast_monthly_kpi
+2,"Forecast horizon starts July 2026 and ends December 2027",0.0,0.0,PASS,"dim_date_month / forecast views"
+3,"ARR roll-forward reconciles",0.02,0.1,PASS,v_arr_forecast
+4,"Forecast ARR starts from June 2026 close",0.0,0.05,PASS,"fact_actual_arr_monthly / v_arr_forecast"
+5,"Services backlog roll-forward reconciles",0.0,0.1,PASS,v_services_forecast
+6,"Forecast P&L revenue ties to ARR and services drivers",0.0,0.1,PASS,"v_forecast_monthly_pnl / v_arr_forecast / v_services_forecast"
+7,"Workforce payroll ties to compensation accounts",0.0,0.1,PASS,"v_workforce_forecast / v_pnl_forecast_detail"
+8,"Cash and AR roll-forward reconciles",0.01,0.1,PASS,v_cash_forecast
+9,"FY2027 revenue scenario monotonicity",0.0,0.0,PASS,"scenario assumptions"
+10,"FY2027 adjusted EBITDA scenario monotonicity",0.0,0.0,PASS,"scenario assumptions"
+11,"Services utilization remains in planning range",0.0,0.0,PASS,"monthly_operating_drivers / scenario assumptions"
+12,"Current Q2 forecast has six future months",0.0,0.0,PASS,fact_current_forecast_pnl_monthly
+13,"Sensitivity base case ties to Base FY2027 outputs",0.0,0.1,PASS,v_sensitivity_new_arr_churn
+14,"Foreign key integrity",0.0,0.0,PASS,"database schema"

@@ -1,0 +1,217 @@
+month_start,region_id,segment,base_new_arr_bookings_usd,base_expansion_arr_bookings_usd,pipeline_stage
+2026-07-01,R01,Enterprise,774388.11,312149.68,Q2 forecast committed + weighted pipeline
+2026-07-01,R01,Mid-Market,326554.64,121630.64,Q2 forecast committed + weighted pipeline
+2026-07-01,R01,SMB,57188.43,21937.66,Q2 forecast committed + weighted pipeline
+2026-07-01,R02,Enterprise,587923.8,229883.44,Q2 forecast committed + weighted pipeline
+2026-07-01,R02,Mid-Market,237367.9,100025.87,Q2 forecast committed + weighted pipeline
+2026-07-01,R02,SMB,47273.69,18071.88,Q2 forecast committed + weighted pipeline
+2026-07-01,R03,Enterprise,864957.82,341662.83,Q2 forecast committed + weighted pipeline
+2026-07-01,R03,Mid-Market,354338.66,137265.16,Q2 forecast committed + weighted pipeline
+2026-07-01,R03,SMB,68083.93,25427,Q2 forecast committed + weighted pipeline
+2026-07-01,R04,Enterprise,351036.93,123111.65,Q2 forecast committed + weighted pipeline
+2026-07-01,R04,Mid-Market,126919.13,48158.02,Q2 forecast committed + weighted pipeline
+2026-07-01,R04,SMB,24064.67,8550.13,Q2 forecast committed + weighted pipeline
+2026-08-01,R01,Enterprise,815349.13,311354.02,Q2 forecast committed + weighted pipeline
+2026-08-01,R01,Mid-Market,305212.22,127276.89,Q2 forecast committed + weighted pipeline
+2026-08-01,R01,SMB,56502.02,23625.64,Q2 forecast committed + weighted pipeline
+2026-08-01,R02,Enterprise,629682.87,236222.42,Q2 forecast committed + weighted pipeline
+2026-08-01,R02,Mid-Market,239741.13,98708.57,Q2 forecast committed + weighted pipeline
+2026-08-01,R02,SMB,44506.87,18420.74,Q2 forecast committed + weighted pipeline
+2026-08-01,R03,Enterprise,941455.32,354551.76,Q2 forecast committed + weighted pipeline
+2026-08-01,R03,Mid-Market,344659.95,144744.41,Q2 forecast committed + weighted pipeline
+2026-08-01,R03,SMB,71651.65,25593.55,Q2 forecast committed + weighted pipeline
+2026-08-01,R04,Enterprise,332693.19,117516.02,Q2 forecast committed + weighted pipeline
+2026-08-01,R04,Mid-Market,129357.9,49697.41,Q2 forecast committed + weighted pipeline
+2026-08-01,R04,SMB,24157.54,8747.57,Q2 forecast committed + weighted pipeline
+2026-09-01,R01,Enterprise,843767.52,336543.37,Q2 forecast committed + weighted pipeline
+2026-09-01,R01,Mid-Market,357681.9,136385.96,Q2 forecast committed + weighted pipeline
+2026-09-01,R01,SMB,68460.85,25077.07,Q2 forecast committed + weighted pipeline
+2026-09-01,R02,Enterprise,707254.28,270689.65,Q2 forecast committed + weighted pipeline
+2026-09-01,R02,Mid-Market,277519.76,111807.44,Q2 forecast committed + weighted pipeline
+2026-09-01,R02,SMB,48529.26,20306.89,Q2 forecast committed + weighted pipeline
+2026-09-01,R03,Enterprise,934375.32,404121.88,Q2 forecast committed + weighted pipeline
+2026-09-01,R03,Mid-Market,403636.53,159683.77,Q2 forecast committed + weighted pipeline
+2026-09-01,R03,SMB,73328.33,29364.41,Q2 forecast committed + weighted pipeline
+2026-09-01,R04,Enterprise,355280.83,143230.35,Q2 forecast committed + weighted pipeline
+2026-09-01,R04,Mid-Market,142035.92,55545.3,Q2 forecast committed + weighted pipeline
+2026-09-01,R04,SMB,24916.85,10177.98,Q2 forecast committed + weighted pipeline
+2026-10-01,R01,Enterprise,813927.95,313427.55,Q2 forecast committed + weighted pipeline
+2026-10-01,R01,Mid-Market,340617.01,129209.52,Q2 forecast committed + weighted pipeline
+2026-10-01,R01,SMB,60828.07,23386.76,Q2 forecast committed + weighted pipeline
+2026-10-01,R02,Enterprise,682235.88,262950.65,Q2 forecast committed + weighted pipeline
+2026-10-01,R02,Mid-Market,272233.39,106209.73,Q2 forecast committed + weighted pipeline
+2026-10-01,R02,SMB,48270.15,19650.95,Q2 forecast committed + weighted pipeline
+2026-10-01,R03,Enterprise,951730.59,356055.9,Q2 forecast committed + weighted pipeline
+2026-10-01,R03,Mid-Market,355024.6,139681.54,Q2 forecast committed + weighted pipeline
+2026-10-01,R03,SMB,71934.24,26464.95,Q2 forecast committed + weighted pipeline
+2026-10-01,R04,Enterprise,361998.97,126117.84,Q2 forecast committed + weighted pipeline
+2026-10-01,R04,Mid-Market,120492.11,53608.29,Q2 forecast committed + weighted pipeline
+2026-10-01,R04,SMB,27239.19,9201.7,Q2 forecast committed + weighted pipeline
+2026-11-01,R01,Enterprise,838625.75,323035.53,Q2 forecast committed + weighted pipeline
+2026-11-01,R01,Mid-Market,333785.09,130338.88,Q2 forecast committed + weighted pipeline
+2026-11-01,R01,SMB,60864.04,24040.27,Q2 forecast committed + weighted pipeline
+2026-11-01,R02,Enterprise,643037.83,251705.57,Q2 forecast committed + weighted pipeline
+2026-11-01,R02,Mid-Market,265259.46,102000.93,Q2 forecast committed + weighted pipeline
+2026-11-01,R02,SMB,49533.06,19519.41,Q2 forecast committed + weighted pipeline
+2026-11-01,R03,Enterprise,1036874.02,359961.72,Q2 forecast committed + weighted pipeline
+2026-11-01,R03,Mid-Market,393971.99,145110.25,Q2 forecast committed + weighted pipeline
+2026-11-01,R03,SMB,75946.39,27898.63,Q2 forecast committed + weighted pipeline
+2026-11-01,R04,Enterprise,366142.82,131321.45,Q2 forecast committed + weighted pipeline
+2026-11-01,R04,Mid-Market,136971.51,54129,Q2 forecast committed + weighted pipeline
+2026-11-01,R04,SMB,25822.51,9877.67,Q2 forecast committed + weighted pipeline
+2026-12-01,R01,Enterprise,935172.31,343606.55,Q2 forecast committed + weighted pipeline
+2026-12-01,R01,Mid-Market,378175.2,137624.73,Q2 forecast committed + weighted pipeline
+2026-12-01,R01,SMB,73133.21,26032.3,Q2 forecast committed + weighted pipeline
+2026-12-01,R02,Enterprise,757608.66,281991.49,Q2 forecast committed + weighted pipeline
+2026-12-01,R02,Mid-Market,292353.82,115490.66,Q2 forecast committed + weighted pipeline
+2026-12-01,R02,SMB,52660.84,21296.02,Q2 forecast committed + weighted pipeline
+2026-12-01,R03,Enterprise,988460.71,385623.45,Q2 forecast committed + weighted pipeline
+2026-12-01,R03,Mid-Market,415240.04,163930.13,Q2 forecast committed + weighted pipeline
+2026-12-01,R03,SMB,71653.99,29364.74,Q2 forecast committed + weighted pipeline
+2026-12-01,R04,Enterprise,376966.69,138693.85,Q2 forecast committed + weighted pipeline
+2026-12-01,R04,Mid-Market,146179.7,53069.22,Q2 forecast committed + weighted pipeline
+2026-12-01,R04,SMB,27156.4,10732.22,Q2 forecast committed + weighted pipeline
+2027-01-01,R01,Enterprise,499173.75,193339.17,FY2027 AOP weighted pipeline
+2027-01-01,R01,Mid-Market,201386,76597.26,FY2027 AOP weighted pipeline
+2027-01-01,R01,SMB,35193.34,13421.36,FY2027 AOP weighted pipeline
+2027-01-01,R02,Enterprise,386590.55,145341.25,FY2027 AOP weighted pipeline
+2027-01-01,R02,Mid-Market,168480.22,58895.45,FY2027 AOP weighted pipeline
+2027-01-01,R02,SMB,26069.01,10737.55,FY2027 AOP weighted pipeline
+2027-01-01,R03,Enterprise,572128.54,223404.67,FY2027 AOP weighted pipeline
+2027-01-01,R03,Mid-Market,228604.36,88493.67,FY2027 AOP weighted pipeline
+2027-01-01,R03,SMB,43049.34,15925.33,FY2027 AOP weighted pipeline
+2027-01-01,R04,Enterprise,188727.78,77710.81,FY2027 AOP weighted pipeline
+2027-01-01,R04,Mid-Market,75161.93,29895.32,FY2027 AOP weighted pipeline
+2027-01-01,R04,SMB,15292.1,5553.79,FY2027 AOP weighted pipeline
+2027-02-01,R01,Enterprise,490579.89,199873.4,FY2027 AOP weighted pipeline
+2027-02-01,R01,Mid-Market,186540.41,76580.38,FY2027 AOP weighted pipeline
+2027-02-01,R01,SMB,37761.49,13578.12,FY2027 AOP weighted pipeline
+2027-02-01,R02,Enterprise,399458.98,148074.14,FY2027 AOP weighted pipeline
+2027-02-01,R02,Mid-Market,157945.14,61645.53,FY2027 AOP weighted pipeline
+2027-02-01,R02,SMB,27754.44,11127.11,FY2027 AOP weighted pipeline
+2027-02-01,R03,Enterprise,576779.66,208236.87,FY2027 AOP weighted pipeline
+2027-02-01,R03,Mid-Market,240762.45,90198.18,FY2027 AOP weighted pipeline
+2027-02-01,R03,SMB,40792.45,16028.65,FY2027 AOP weighted pipeline
+2027-02-01,R04,Enterprise,188670.83,78481.69,FY2027 AOP weighted pipeline
+2027-02-01,R04,Mid-Market,76258.65,30380.22,FY2027 AOP weighted pipeline
+2027-02-01,R04,SMB,15515.42,5669.03,FY2027 AOP weighted pipeline
+2027-03-01,R01,Enterprise,539893.04,203622.14,FY2027 AOP weighted pipeline
+2027-03-01,R01,Mid-Market,209077.38,79123.4,FY2027 AOP weighted pipeline
+2027-03-01,R01,SMB,39785.9,15341.88,FY2027 AOP weighted pipeline
+2027-03-01,R02,Enterprise,401681.97,161166.39,FY2027 AOP weighted pipeline
+2027-03-01,R02,Mid-Market,156080.01,61444.97,FY2027 AOP weighted pipeline
+2027-03-01,R02,SMB,31689.48,11455.08,FY2027 AOP weighted pipeline
+2027-03-01,R03,Enterprise,577622.29,226478.07,FY2027 AOP weighted pipeline
+2027-03-01,R03,Mid-Market,238171.93,91158.99,FY2027 AOP weighted pipeline
+2027-03-01,R03,SMB,45191.39,17544,FY2027 AOP weighted pipeline
+2027-03-01,R04,Enterprise,206699.28,81824.31,FY2027 AOP weighted pipeline
+2027-03-01,R04,Mid-Market,85268.33,33080.64,FY2027 AOP weighted pipeline
+2027-03-01,R04,SMB,15063.89,5635.39,FY2027 AOP weighted pipeline
+2027-04-01,R01,Enterprise,513418.84,202051.54,FY2027 AOP weighted pipeline
+2027-04-01,R01,Mid-Market,204863.48,76107.54,FY2027 AOP weighted pipeline
+2027-04-01,R01,SMB,39174.51,13769,FY2027 AOP weighted pipeline
+2027-04-01,R02,Enterprise,383978.72,159116.57,FY2027 AOP weighted pipeline
+2027-04-01,R02,Mid-Market,165166.97,60947.78,FY2027 AOP weighted pipeline
+2027-04-01,R02,SMB,31628.35,12044.07,FY2027 AOP weighted pipeline
+2027-04-01,R03,Enterprise,552051.51,233336.81,FY2027 AOP weighted pipeline
+2027-04-01,R03,Mid-Market,232225.55,84289.68,FY2027 AOP weighted pipeline
+2027-04-01,R03,SMB,43167.28,17045.95,FY2027 AOP weighted pipeline
+2027-04-01,R04,Enterprise,204276.46,81996.79,FY2027 AOP weighted pipeline
+2027-04-01,R04,Mid-Market,79749.1,30448.43,FY2027 AOP weighted pipeline
+2027-04-01,R04,SMB,14018.84,5825.46,FY2027 AOP weighted pipeline
+2027-05-01,R01,Enterprise,538471.19,197951.01,FY2027 AOP weighted pipeline
+2027-05-01,R01,Mid-Market,215237.64,81007.11,FY2027 AOP weighted pipeline
+2027-05-01,R01,SMB,40006.78,15504,FY2027 AOP weighted pipeline
+2027-05-01,R02,Enterprise,398503.44,159010.66,FY2027 AOP weighted pipeline
+2027-05-01,R02,Mid-Market,165571.94,65189.95,FY2027 AOP weighted pipeline
+2027-05-01,R02,SMB,30004.7,12422.31,FY2027 AOP weighted pipeline
+2027-05-01,R03,Enterprise,596238.15,233423.55,FY2027 AOP weighted pipeline
+2027-05-01,R03,Mid-Market,223442.05,91615.44,FY2027 AOP weighted pipeline
+2027-05-01,R03,SMB,43889.92,16346.67,FY2027 AOP weighted pipeline
+2027-05-01,R04,Enterprise,208483.97,83191.88,FY2027 AOP weighted pipeline
+2027-05-01,R04,Mid-Market,90869.11,31443.44,FY2027 AOP weighted pipeline
+2027-05-01,R04,SMB,15889.04,5785.04,FY2027 AOP weighted pipeline
+2027-06-01,R01,Enterprise,511713.49,200093.51,FY2027 AOP weighted pipeline
+2027-06-01,R01,Mid-Market,215299.67,79519.51,FY2027 AOP weighted pipeline
+2027-06-01,R01,SMB,40183.92,14795.84,FY2027 AOP weighted pipeline
+2027-06-01,R02,Enterprise,423981.25,156965.56,FY2027 AOP weighted pipeline
+2027-06-01,R02,Mid-Market,180725.71,60719.54,FY2027 AOP weighted pipeline
+2027-06-01,R02,SMB,28386.87,12036.92,FY2027 AOP weighted pipeline
+2027-06-01,R03,Enterprise,604004.2,225762.83,FY2027 AOP weighted pipeline
+2027-06-01,R03,Mid-Market,228806.6,92290.09,FY2027 AOP weighted pipeline
+2027-06-01,R03,SMB,46400.1,16552.58,FY2027 AOP weighted pipeline
+2027-06-01,R04,Enterprise,217170.16,78080.06,FY2027 AOP weighted pipeline
+2027-06-01,R04,Mid-Market,83525.76,33056.48,FY2027 AOP weighted pipeline
+2027-06-01,R04,SMB,13981.3,5893.45,FY2027 AOP weighted pipeline
+2027-07-01,R01,Enterprise,516098.81,200619.18,FY2027 AOP weighted pipeline
+2027-07-01,R01,Mid-Market,203869.82,82500.34,FY2027 AOP weighted pipeline
+2027-07-01,R01,SMB,41645.32,15089.15,FY2027 AOP weighted pipeline
+2027-07-01,R02,Enterprise,412472.18,154345.48,FY2027 AOP weighted pipeline
+2027-07-01,R02,Mid-Market,155018.07,64903.26,FY2027 AOP weighted pipeline
+2027-07-01,R02,SMB,30253.19,11331.23,FY2027 AOP weighted pipeline
+2027-07-01,R03,Enterprise,618332.88,216978.44,FY2027 AOP weighted pipeline
+2027-07-01,R03,Mid-Market,232149.94,93401.88,FY2027 AOP weighted pipeline
+2027-07-01,R03,SMB,45936.32,17176.75,FY2027 AOP weighted pipeline
+2027-07-01,R04,Enterprise,208695.2,77724.18,FY2027 AOP weighted pipeline
+2027-07-01,R04,Mid-Market,83054.38,31435.49,FY2027 AOP weighted pipeline
+2027-07-01,R04,SMB,15914.24,5982.5,FY2027 AOP weighted pipeline
+2027-08-01,R01,Enterprise,542008.53,208320.78,FY2027 AOP weighted pipeline
+2027-08-01,R01,Mid-Market,206854.31,80176.73,FY2027 AOP weighted pipeline
+2027-08-01,R01,SMB,41430.31,14576.77,FY2027 AOP weighted pipeline
+2027-08-01,R02,Enterprise,428927.38,161379.03,FY2027 AOP weighted pipeline
+2027-08-01,R02,Mid-Market,175452.94,64003.86,FY2027 AOP weighted pipeline
+2027-08-01,R02,SMB,28979.81,11897.38,FY2027 AOP weighted pipeline
+2027-08-01,R03,Enterprise,582100.43,228706.17,FY2027 AOP weighted pipeline
+2027-08-01,R03,Mid-Market,236543.8,91311.05,FY2027 AOP weighted pipeline
+2027-08-01,R03,SMB,42641.01,17571.1,FY2027 AOP weighted pipeline
+2027-08-01,R04,Enterprise,221375.04,77240.96,FY2027 AOP weighted pipeline
+2027-08-01,R04,Mid-Market,87401.46,33109.8,FY2027 AOP weighted pipeline
+2027-08-01,R04,SMB,16779.29,6232.55,FY2027 AOP weighted pipeline
+2027-09-01,R01,Enterprise,635716.62,220260.31,FY2027 AOP weighted pipeline
+2027-09-01,R01,Mid-Market,231628.37,87229.2,FY2027 AOP weighted pipeline
+2027-09-01,R01,SMB,44858.99,17335.84,FY2027 AOP weighted pipeline
+2027-09-01,R02,Enterprise,456282.95,175968.43,FY2027 AOP weighted pipeline
+2027-09-01,R02,Mid-Market,195952.44,75004.35,FY2027 AOP weighted pipeline
+2027-09-01,R02,SMB,34455.92,12687.65,FY2027 AOP weighted pipeline
+2027-09-01,R03,Enterprise,683368.74,248242.54,FY2027 AOP weighted pipeline
+2027-09-01,R03,Mid-Market,250313.36,101900.43,FY2027 AOP weighted pipeline
+2027-09-01,R03,SMB,49858.73,19566.43,FY2027 AOP weighted pipeline
+2027-09-01,R04,Enterprise,238052.41,89971.69,FY2027 AOP weighted pipeline
+2027-09-01,R04,Mid-Market,91341.67,37316.06,FY2027 AOP weighted pipeline
+2027-09-01,R04,SMB,18864.1,6694.48,FY2027 AOP weighted pipeline
+2027-10-01,R01,Enterprise,534263.8,215067.89,FY2027 AOP weighted pipeline
+2027-10-01,R01,Mid-Market,221085.89,88063.59,FY2027 AOP weighted pipeline
+2027-10-01,R01,SMB,40890.62,16373.45,FY2027 AOP weighted pipeline
+2027-10-01,R02,Enterprise,439954.31,172393,FY2027 AOP weighted pipeline
+2027-10-01,R02,Mid-Market,178543.03,67418.21,FY2027 AOP weighted pipeline
+2027-10-01,R02,SMB,32266.83,12181.56,FY2027 AOP weighted pipeline
+2027-10-01,R03,Enterprise,650479.31,231708.48,FY2027 AOP weighted pipeline
+2027-10-01,R03,Mid-Market,270079,99229.21,FY2027 AOP weighted pipeline
+2027-10-01,R03,SMB,44385.29,17018.32,FY2027 AOP weighted pipeline
+2027-10-01,R04,Enterprise,226649.96,82670.66,FY2027 AOP weighted pipeline
+2027-10-01,R04,Mid-Market,85418.07,33804.37,FY2027 AOP weighted pipeline
+2027-10-01,R04,SMB,16099.79,6394.92,FY2027 AOP weighted pipeline
+2027-11-01,R01,Enterprise,563473.99,209444.17,FY2027 AOP weighted pipeline
+2027-11-01,R01,Mid-Market,217775.7,84386.83,FY2027 AOP weighted pipeline
+2027-11-01,R01,SMB,42479.37,16548.89,FY2027 AOP weighted pipeline
+2027-11-01,R02,Enterprise,453890.53,176003.06,FY2027 AOP weighted pipeline
+2027-11-01,R02,Mid-Market,184086.42,70424.55,FY2027 AOP weighted pipeline
+2027-11-01,R02,SMB,33543.05,12711.56,FY2027 AOP weighted pipeline
+2027-11-01,R03,Enterprise,667941.21,235037.13,FY2027 AOP weighted pipeline
+2027-11-01,R03,Mid-Market,257964.75,97975.87,FY2027 AOP weighted pipeline
+2027-11-01,R03,SMB,47027.85,17638.61,FY2027 AOP weighted pipeline
+2027-11-01,R04,Enterprise,211706.68,85970.68,FY2027 AOP weighted pipeline
+2027-11-01,R04,Mid-Market,89571.85,36035.42,FY2027 AOP weighted pipeline
+2027-11-01,R04,SMB,16455.53,6242.74,FY2027 AOP weighted pipeline
+2027-12-01,R01,Enterprise,617389.08,223397.28,FY2027 AOP weighted pipeline
+2027-12-01,R01,Mid-Market,245994.23,93395.8,FY2027 AOP weighted pipeline
+2027-12-01,R01,SMB,42810.82,17682.55,FY2027 AOP weighted pipeline
+2027-12-01,R02,Enterprise,462211.49,184779.37,FY2027 AOP weighted pipeline
+2027-12-01,R02,Mid-Market,197331.95,75738.32,FY2027 AOP weighted pipeline
+2027-12-01,R02,SMB,35682.71,14127.03,FY2027 AOP weighted pipeline
+2027-12-01,R03,Enterprise,701528.79,256946.19,FY2027 AOP weighted pipeline
+2027-12-01,R03,Mid-Market,274122.92,105324.75,FY2027 AOP weighted pipeline
+2027-12-01,R03,SMB,45113.06,19269.54,FY2027 AOP weighted pipeline
+2027-12-01,R04,Enterprise,254227.4,91281.78,FY2027 AOP weighted pipeline
+2027-12-01,R04,Mid-Market,85787.69,35856.46,FY2027 AOP weighted pipeline
+2027-12-01,R04,SMB,15906.09,6813.25,FY2027 AOP weighted pipeline

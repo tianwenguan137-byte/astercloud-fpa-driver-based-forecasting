@@ -1,0 +1,487 @@
+pnl_row_id,version,month_start,account_id,department_id,region_id,business_line,amount_usd,driver
+Q2F-002323,2026_Q2_Forecast,2026-07-01,A4010,D00,R01,Services,239935.21,Recognized services revenue from project delivery
+Q2F-002324,2026_Q2_Forecast,2026-07-01,A4010,D00,R01,Services,102829.38,Recognized services revenue from project delivery
+Q2F-002325,2026_Q2_Forecast,2026-07-01,A4010,D00,R01,Services,77122.03,Recognized services revenue from project delivery
+Q2F-002326,2026_Q2_Forecast,2026-07-01,A4020,D00,R01,Services,8569.12,Recognized services revenue from project delivery
+Q2F-002327,2026_Q2_Forecast,2026-07-01,A4010,D00,R02,Services,188242.86,Recognized services revenue from project delivery
+Q2F-002328,2026_Q2_Forecast,2026-07-01,A4010,D00,R02,Services,80675.51,Recognized services revenue from project delivery
+Q2F-002329,2026_Q2_Forecast,2026-07-01,A4010,D00,R02,Services,60506.63,Recognized services revenue from project delivery
+Q2F-002330,2026_Q2_Forecast,2026-07-01,A4020,D00,R02,Services,6722.96,Recognized services revenue from project delivery
+Q2F-002331,2026_Q2_Forecast,2026-07-01,A4010,D00,R03,Services,294451.1,Recognized services revenue from project delivery
+Q2F-002332,2026_Q2_Forecast,2026-07-01,A4010,D00,R03,Services,126193.33,Recognized services revenue from project delivery
+Q2F-002333,2026_Q2_Forecast,2026-07-01,A4010,D00,R03,Services,94645,Recognized services revenue from project delivery
+Q2F-002334,2026_Q2_Forecast,2026-07-01,A4020,D00,R03,Services,10516.1,Recognized services revenue from project delivery
+Q2F-002335,2026_Q2_Forecast,2026-07-01,A4010,D00,R04,Services,81202.55,Recognized services revenue from project delivery
+Q2F-002336,2026_Q2_Forecast,2026-07-01,A4010,D00,R04,Services,34801.09,Recognized services revenue from project delivery
+Q2F-002337,2026_Q2_Forecast,2026-07-01,A4010,D00,R04,Services,26100.82,Recognized services revenue from project delivery
+Q2F-002338,2026_Q2_Forecast,2026-07-01,A4020,D00,R04,Services,2900.1,Recognized services revenue from project delivery
+Q2F-002339,2026_Q2_Forecast,2026-07-01,A5020,D03,R01,Services,265214.1,Services delivery labor
+Q2F-002340,2026_Q2_Forecast,2026-07-01,A5020,D03,R02,Services,208075.59,Services delivery labor
+Q2F-002341,2026_Q2_Forecast,2026-07-01,A5020,D03,R03,Services,325473.63,Services delivery labor
+Q2F-002342,2026_Q2_Forecast,2026-07-01,A5020,D03,R04,Services,89757.82,Services delivery labor
+Q2F-002343,2026_Q2_Forecast,2026-07-01,A5030,D03,R01,Services,28706.53,Services subcontractors
+Q2F-002344,2026_Q2_Forecast,2026-07-01,A5030,D03,R02,Services,22521.91,Services subcontractors
+Q2F-002345,2026_Q2_Forecast,2026-07-01,A5030,D03,R03,Services,35228.97,Services subcontractors
+Q2F-002346,2026_Q2_Forecast,2026-07-01,A5030,D03,R04,Services,9715.31,Services subcontractors
+Q2F-002347,2026_Q2_Forecast,2026-07-01,A5040,D03,R01,Services,7283.75,Project travel and other
+Q2F-002348,2026_Q2_Forecast,2026-07-01,A5040,D03,R02,Services,5714.52,Project travel and other
+Q2F-002349,2026_Q2_Forecast,2026-07-01,A5040,D03,R03,Services,8938.69,Project travel and other
+Q2F-002350,2026_Q2_Forecast,2026-07-01,A5040,D03,R04,Services,2465.07,Project travel and other
+Q2F-002351,2026_Q2_Forecast,2026-07-01,A6100,D04,R01,Corporate,505556.42,Sales compensation
+Q2F-002352,2026_Q2_Forecast,2026-07-01,A6100,D04,R02,Corporate,334713.21,Sales compensation
+Q2F-002353,2026_Q2_Forecast,2026-07-01,A6100,D04,R03,Corporate,543327.87,Sales compensation
+Q2F-002354,2026_Q2_Forecast,2026-07-01,A6100,D04,R04,Corporate,142950.44,Sales compensation
+Q2F-002355,2026_Q2_Forecast,2026-07-01,A6110,D04,R01,Corporate,174329.8,Sales commissions
+Q2F-002356,2026_Q2_Forecast,2026-07-01,A6110,D04,R02,Corporate,115418.35,Sales commissions
+Q2F-002357,2026_Q2_Forecast,2026-07-01,A6110,D04,R03,Corporate,187354.44,Sales commissions
+Q2F-002358,2026_Q2_Forecast,2026-07-01,A6110,D04,R04,Corporate,49293.25,Sales commissions
+Q2F-002359,2026_Q2_Forecast,2026-07-01,A6120,D05,R01,Corporate,69731.92,Marketing compensation
+Q2F-002360,2026_Q2_Forecast,2026-07-01,A6120,D05,R02,Corporate,46167.34,Marketing compensation
+Q2F-002361,2026_Q2_Forecast,2026-07-01,A6120,D05,R03,Corporate,74941.78,Marketing compensation
+Q2F-002362,2026_Q2_Forecast,2026-07-01,A6120,D05,R04,Corporate,19717.3,Marketing compensation
+Q2F-002363,2026_Q2_Forecast,2026-07-01,A6130,D05,R01,Corporate,122030.86,Marketing programs
+Q2F-002364,2026_Q2_Forecast,2026-07-01,A6130,D05,R02,Corporate,80792.84,Marketing programs
+Q2F-002365,2026_Q2_Forecast,2026-07-01,A6130,D05,R03,Corporate,131148.11,Marketing programs
+Q2F-002366,2026_Q2_Forecast,2026-07-01,A6130,D05,R04,Corporate,34505.28,Marketing programs
+Q2F-002367,2026_Q2_Forecast,2026-07-01,A6200,D06,R01,Corporate,786250.95,Product and engineering compensation
+Q2F-002368,2026_Q2_Forecast,2026-07-01,A6200,D06,R02,Corporate,520552.35,Product and engineering compensation
+Q2F-002369,2026_Q2_Forecast,2026-07-01,A6200,D06,R03,Corporate,844993.84,Product and engineering compensation
+Q2F-002370,2026_Q2_Forecast,2026-07-01,A6200,D06,R04,Corporate,222319.23,Product and engineering compensation
+Q2F-002371,2026_Q2_Forecast,2026-07-01,A6210,D06,R01,Corporate,97177.08,Engineering tools
+Q2F-002372,2026_Q2_Forecast,2026-07-01,A6210,D06,R02,Corporate,64337.93,Engineering tools
+Q2F-002373,2026_Q2_Forecast,2026-07-01,A6210,D06,R03,Corporate,104437.44,Engineering tools
+Q2F-002374,2026_Q2_Forecast,2026-07-01,A6210,D06,R04,Corporate,27477.66,Engineering tools
+Q2F-002375,2026_Q2_Forecast,2026-07-01,A6300,D07,R01,Corporate,339314.89,G&A compensation
+Q2F-002376,2026_Q2_Forecast,2026-07-01,A6300,D07,R02,Corporate,224649.86,G&A compensation
+Q2F-002377,2026_Q2_Forecast,2026-07-01,A6300,D07,R03,Corporate,364666,G&A compensation
+Q2F-002378,2026_Q2_Forecast,2026-07-01,A6300,D07,R04,Corporate,95944.22,G&A compensation
+Q2F-002379,2026_Q2_Forecast,2026-07-01,A6310,D10,R01,Corporate,81903.59,Facilities and workplace
+Q2F-002380,2026_Q2_Forecast,2026-07-01,A6310,D10,R02,Corporate,54225.83,Facilities and workplace
+Q2F-002381,2026_Q2_Forecast,2026-07-01,A6310,D10,R03,Corporate,88022.83,Facilities and workplace
+Q2F-002382,2026_Q2_Forecast,2026-07-01,A6310,D10,R04,Corporate,23158.95,Facilities and workplace
+Q2F-002383,2026_Q2_Forecast,2026-07-01,A6320,D10,R01,Corporate,58502.57,Corporate IT and software
+Q2F-002384,2026_Q2_Forecast,2026-07-01,A6320,D10,R02,Corporate,38732.73,Corporate IT and software
+Q2F-002385,2026_Q2_Forecast,2026-07-01,A6320,D10,R03,Corporate,62873.45,Corporate IT and software
+Q2F-002386,2026_Q2_Forecast,2026-07-01,A6320,D10,R04,Corporate,16542.11,Corporate IT and software
+Q2F-002387,2026_Q2_Forecast,2026-07-01,A6330,D07,R01,Corporate,46802.05,Professional fees
+Q2F-002388,2026_Q2_Forecast,2026-07-01,A6330,D07,R02,Corporate,30986.19,Professional fees
+Q2F-002389,2026_Q2_Forecast,2026-07-01,A6330,D07,R03,Corporate,50298.76,Professional fees
+Q2F-002390,2026_Q2_Forecast,2026-07-01,A6330,D07,R04,Corporate,13233.69,Professional fees
+Q2F-002391,2026_Q2_Forecast,2026-07-01,A6340,D08,R01,Corporate,17550.77,Recruiting
+Q2F-002392,2026_Q2_Forecast,2026-07-01,A6340,D08,R02,Corporate,11619.82,Recruiting
+Q2F-002393,2026_Q2_Forecast,2026-07-01,A6340,D08,R03,Corporate,18862.03,Recruiting
+Q2F-002394,2026_Q2_Forecast,2026-07-01,A6340,D08,R04,Corporate,4962.64,Recruiting
+Q2F-002395,2026_Q2_Forecast,2026-07-01,A6350,D07,R01,Corporate,23401.03,Corporate travel and entertainment
+Q2F-002396,2026_Q2_Forecast,2026-07-01,A6350,D07,R02,Corporate,15493.09,Corporate travel and entertainment
+Q2F-002397,2026_Q2_Forecast,2026-07-01,A6350,D07,R03,Corporate,25149.38,Corporate travel and entertainment
+Q2F-002398,2026_Q2_Forecast,2026-07-01,A6350,D07,R04,Corporate,6616.84,Corporate travel and entertainment
+Q2F-002399,2026_Q2_Forecast,2026-07-01,A6360,D07,R01,Corporate,17550.77,Bad debt expense
+Q2F-002400,2026_Q2_Forecast,2026-07-01,A6360,D07,R02,Corporate,11619.82,Bad debt expense
+Q2F-002401,2026_Q2_Forecast,2026-07-01,A6360,D07,R03,Corporate,18862.03,Bad debt expense
+Q2F-002402,2026_Q2_Forecast,2026-07-01,A6360,D07,R04,Corporate,4962.64,Bad debt expense
+Q2F-002403,2026_Q2_Forecast,2026-07-01,A6370,D10,R02,Corporate,213403.72,Depreciation and amortization
+Q2F-002404,2026_Q2_Forecast,2026-08-01,A4010,D00,R01,Services,281565.22,Recognized services revenue from project delivery
+Q2F-002405,2026_Q2_Forecast,2026-08-01,A4010,D00,R01,Services,120670.81,Recognized services revenue from project delivery
+Q2F-002406,2026_Q2_Forecast,2026-08-01,A4010,D00,R01,Services,90503.11,Recognized services revenue from project delivery
+Q2F-002407,2026_Q2_Forecast,2026-08-01,A4020,D00,R01,Services,10055.9,Recognized services revenue from project delivery
+Q2F-002408,2026_Q2_Forecast,2026-08-01,A4010,D00,R02,Services,241776.72,Recognized services revenue from project delivery
+Q2F-002409,2026_Q2_Forecast,2026-08-01,A4010,D00,R02,Services,103618.6,Recognized services revenue from project delivery
+Q2F-002410,2026_Q2_Forecast,2026-08-01,A4010,D00,R02,Services,77713.95,Recognized services revenue from project delivery
+Q2F-002411,2026_Q2_Forecast,2026-08-01,A4020,D00,R02,Services,8634.88,Recognized services revenue from project delivery
+Q2F-002412,2026_Q2_Forecast,2026-08-01,A4010,D00,R03,Services,371143.12,Recognized services revenue from project delivery
+Q2F-002413,2026_Q2_Forecast,2026-08-01,A4010,D00,R03,Services,159061.34,Recognized services revenue from project delivery
+Q2F-002414,2026_Q2_Forecast,2026-08-01,A4010,D00,R03,Services,119296,Recognized services revenue from project delivery
+Q2F-002415,2026_Q2_Forecast,2026-08-01,A4020,D00,R03,Services,13255.12,Recognized services revenue from project delivery
+Q2F-002416,2026_Q2_Forecast,2026-08-01,A4010,D00,R04,Services,102341.28,Recognized services revenue from project delivery
+Q2F-002417,2026_Q2_Forecast,2026-08-01,A4010,D00,R04,Services,43860.55,Recognized services revenue from project delivery
+Q2F-002418,2026_Q2_Forecast,2026-08-01,A4010,D00,R04,Services,32895.41,Recognized services revenue from project delivery
+Q2F-002419,2026_Q2_Forecast,2026-08-01,A4020,D00,R04,Services,3655.05,Recognized services revenue from project delivery
+Q2F-002420,2026_Q2_Forecast,2026-08-01,A5020,D03,R01,Services,311230.13,Services delivery labor
+Q2F-002421,2026_Q2_Forecast,2026-08-01,A5020,D03,R02,Services,267249.63,Services delivery labor
+Q2F-002422,2026_Q2_Forecast,2026-08-01,A5020,D03,R03,Services,410245.7,Services delivery labor
+Q2F-002423,2026_Q2_Forecast,2026-08-01,A5020,D03,R04,Services,113123.67,Services delivery labor
+Q2F-002424,2026_Q2_Forecast,2026-08-01,A5030,D03,R01,Services,33687.27,Services subcontractors
+Q2F-002425,2026_Q2_Forecast,2026-08-01,A5030,D03,R02,Services,28926.86,Services subcontractors
+Q2F-002426,2026_Q2_Forecast,2026-08-01,A5030,D03,R03,Services,44404.62,Services subcontractors
+Q2F-002427,2026_Q2_Forecast,2026-08-01,A5030,D03,R04,Services,12244.4,Services subcontractors
+Q2F-002428,2026_Q2_Forecast,2026-08-01,A5040,D03,R01,Services,8547.52,Project travel and other
+Q2F-002429,2026_Q2_Forecast,2026-08-01,A5040,D03,R02,Services,7339.65,Project travel and other
+Q2F-002430,2026_Q2_Forecast,2026-08-01,A5040,D03,R03,Services,11266.84,Project travel and other
+Q2F-002431,2026_Q2_Forecast,2026-08-01,A5040,D03,R04,Services,3106.79,Project travel and other
+Q2F-002432,2026_Q2_Forecast,2026-08-01,A6100,D04,R01,Corporate,524513.09,Sales compensation
+Q2F-002433,2026_Q2_Forecast,2026-08-01,A6100,D04,R02,Corporate,347263.84,Sales compensation
+Q2F-002434,2026_Q2_Forecast,2026-08-01,A6100,D04,R03,Corporate,563700.85,Sales compensation
+Q2F-002435,2026_Q2_Forecast,2026-08-01,A6100,D04,R04,Corporate,148310.61,Sales compensation
+Q2F-002436,2026_Q2_Forecast,2026-08-01,A6110,D04,R01,Corporate,180866.58,Sales commissions
+Q2F-002437,2026_Q2_Forecast,2026-08-01,A6110,D04,R02,Corporate,119746.15,Sales commissions
+Q2F-002438,2026_Q2_Forecast,2026-08-01,A6110,D04,R03,Corporate,194379.6,Sales commissions
+Q2F-002439,2026_Q2_Forecast,2026-08-01,A6110,D04,R04,Corporate,51141.6,Sales commissions
+Q2F-002440,2026_Q2_Forecast,2026-08-01,A6120,D05,R01,Corporate,72346.63,Marketing compensation
+Q2F-002441,2026_Q2_Forecast,2026-08-01,A6120,D05,R02,Corporate,47898.46,Marketing compensation
+Q2F-002442,2026_Q2_Forecast,2026-08-01,A6120,D05,R03,Corporate,77751.84,Marketing compensation
+Q2F-002443,2026_Q2_Forecast,2026-08-01,A6120,D05,R04,Corporate,20456.64,Marketing compensation
+Q2F-002444,2026_Q2_Forecast,2026-08-01,A6130,D05,R01,Corporate,126606.61,Marketing programs
+Q2F-002445,2026_Q2_Forecast,2026-08-01,A6130,D05,R02,Corporate,83822.31,Marketing programs
+Q2F-002446,2026_Q2_Forecast,2026-08-01,A6130,D05,R03,Corporate,136065.72,Marketing programs
+Q2F-002447,2026_Q2_Forecast,2026-08-01,A6130,D05,R04,Corporate,35799.11,Marketing programs
+Q2F-002448,2026_Q2_Forecast,2026-08-01,A6200,D06,R01,Corporate,815732.74,Product and engineering compensation
+Q2F-002449,2026_Q2_Forecast,2026-08-01,A6200,D06,R02,Corporate,540071.33,Product and engineering compensation
+Q2F-002450,2026_Q2_Forecast,2026-08-01,A6200,D06,R03,Corporate,876678.28,Product and engineering compensation
+Q2F-002451,2026_Q2_Forecast,2026-08-01,A6200,D06,R04,Corporate,230655.46,Product and engineering compensation
+Q2F-002452,2026_Q2_Forecast,2026-08-01,A6210,D06,R01,Corporate,100820.9,Engineering tools
+Q2F-002453,2026_Q2_Forecast,2026-08-01,A6210,D06,R02,Corporate,66750.39,Engineering tools
+Q2F-002454,2026_Q2_Forecast,2026-08-01,A6210,D06,R03,Corporate,108353.5,Engineering tools
+Q2F-002455,2026_Q2_Forecast,2026-08-01,A6210,D06,R04,Corporate,28507.97,Engineering tools
+Q2F-002456,2026_Q2_Forecast,2026-08-01,A6300,D07,R01,Corporate,352038.07,G&A compensation
+Q2F-002457,2026_Q2_Forecast,2026-08-01,A6300,D07,R02,Corporate,233073.48,G&A compensation
+Q2F-002458,2026_Q2_Forecast,2026-08-01,A6300,D07,R03,Corporate,378339.76,G&A compensation
+Q2F-002459,2026_Q2_Forecast,2026-08-01,A6300,D07,R04,Corporate,99541.8,G&A compensation
+Q2F-002460,2026_Q2_Forecast,2026-08-01,A6310,D10,R01,Corporate,84974.71,Facilities and workplace
+Q2F-002461,2026_Q2_Forecast,2026-08-01,A6310,D10,R02,Corporate,56259.12,Facilities and workplace
+Q2F-002462,2026_Q2_Forecast,2026-08-01,A6310,D10,R03,Corporate,91323.39,Facilities and workplace
+Q2F-002463,2026_Q2_Forecast,2026-08-01,A6310,D10,R04,Corporate,24027.32,Facilities and workplace
+Q2F-002464,2026_Q2_Forecast,2026-08-01,A6320,D10,R01,Corporate,60696.22,Corporate IT and software
+Q2F-002465,2026_Q2_Forecast,2026-08-01,A6320,D10,R02,Corporate,40185.08,Corporate IT and software
+Q2F-002466,2026_Q2_Forecast,2026-08-01,A6320,D10,R03,Corporate,65230.99,Corporate IT and software
+Q2F-002467,2026_Q2_Forecast,2026-08-01,A6320,D10,R04,Corporate,17162.38,Corporate IT and software
+Q2F-002468,2026_Q2_Forecast,2026-08-01,A6330,D07,R01,Corporate,48556.97,Professional fees
+Q2F-002469,2026_Q2_Forecast,2026-08-01,A6330,D07,R02,Corporate,32148.07,Professional fees
+Q2F-002470,2026_Q2_Forecast,2026-08-01,A6330,D07,R03,Corporate,52184.79,Professional fees
+Q2F-002471,2026_Q2_Forecast,2026-08-01,A6330,D07,R04,Corporate,13729.91,Professional fees
+Q2F-002472,2026_Q2_Forecast,2026-08-01,A6340,D08,R01,Corporate,18208.87,Recruiting
+Q2F-002473,2026_Q2_Forecast,2026-08-01,A6340,D08,R02,Corporate,12055.52,Recruiting
+Q2F-002474,2026_Q2_Forecast,2026-08-01,A6340,D08,R03,Corporate,19569.3,Recruiting
+Q2F-002475,2026_Q2_Forecast,2026-08-01,A6340,D08,R04,Corporate,5148.71,Recruiting
+Q2F-002476,2026_Q2_Forecast,2026-08-01,A6350,D07,R01,Corporate,24278.49,Corporate travel and entertainment
+Q2F-002477,2026_Q2_Forecast,2026-08-01,A6350,D07,R02,Corporate,16074.03,Corporate travel and entertainment
+Q2F-002478,2026_Q2_Forecast,2026-08-01,A6350,D07,R03,Corporate,26092.4,Corporate travel and entertainment
+Q2F-002479,2026_Q2_Forecast,2026-08-01,A6350,D07,R04,Corporate,6864.95,Corporate travel and entertainment
+Q2F-002480,2026_Q2_Forecast,2026-08-01,A6360,D07,R01,Corporate,18208.87,Bad debt expense
+Q2F-002481,2026_Q2_Forecast,2026-08-01,A6360,D07,R02,Corporate,12055.52,Bad debt expense
+Q2F-002482,2026_Q2_Forecast,2026-08-01,A6360,D07,R03,Corporate,19569.3,Bad debt expense
+Q2F-002483,2026_Q2_Forecast,2026-08-01,A6360,D07,R04,Corporate,5148.71,Bad debt expense
+Q2F-002484,2026_Q2_Forecast,2026-08-01,A6370,D10,R02,Corporate,221405.65,Depreciation and amortization
+Q2F-002485,2026_Q2_Forecast,2026-09-01,A4010,D00,R01,Services,307294.05,Recognized services revenue from project delivery
+Q2F-002486,2026_Q2_Forecast,2026-09-01,A4010,D00,R01,Services,131697.45,Recognized services revenue from project delivery
+Q2F-002487,2026_Q2_Forecast,2026-09-01,A4010,D00,R01,Services,98773.09,Recognized services revenue from project delivery
+Q2F-002488,2026_Q2_Forecast,2026-09-01,A4020,D00,R01,Services,10974.78,Recognized services revenue from project delivery
+Q2F-002489,2026_Q2_Forecast,2026-09-01,A4010,D00,R02,Services,239697.22,Recognized services revenue from project delivery
+Q2F-002490,2026_Q2_Forecast,2026-09-01,A4010,D00,R02,Services,102727.38,Recognized services revenue from project delivery
+Q2F-002491,2026_Q2_Forecast,2026-09-01,A4010,D00,R02,Services,77045.54,Recognized services revenue from project delivery
+Q2F-002492,2026_Q2_Forecast,2026-09-01,A4020,D00,R02,Services,8560.61,Recognized services revenue from project delivery
+Q2F-002493,2026_Q2_Forecast,2026-09-01,A4010,D00,R03,Services,375104.16,Recognized services revenue from project delivery
+Q2F-002494,2026_Q2_Forecast,2026-09-01,A4010,D00,R03,Services,160758.92,Recognized services revenue from project delivery
+Q2F-002495,2026_Q2_Forecast,2026-09-01,A4010,D00,R03,Services,120569.19,Recognized services revenue from project delivery
+Q2F-002496,2026_Q2_Forecast,2026-09-01,A4020,D00,R03,Services,13396.58,Recognized services revenue from project delivery
+Q2F-002497,2026_Q2_Forecast,2026-09-01,A4010,D00,R04,Services,98840.13,Recognized services revenue from project delivery
+Q2F-002498,2026_Q2_Forecast,2026-09-01,A4010,D00,R04,Services,42360.06,Recognized services revenue from project delivery
+Q2F-002499,2026_Q2_Forecast,2026-09-01,A4010,D00,R04,Services,31770.04,Recognized services revenue from project delivery
+Q2F-002500,2026_Q2_Forecast,2026-09-01,A4020,D00,R04,Services,3530.01,Recognized services revenue from project delivery
+Q2F-002501,2026_Q2_Forecast,2026-09-01,A5020,D03,R01,Services,339669.67,Services delivery labor
+Q2F-002502,2026_Q2_Forecast,2026-09-01,A5020,D03,R02,Services,264951.03,Services delivery labor
+Q2F-002503,2026_Q2_Forecast,2026-09-01,A5020,D03,R03,Services,414624.06,Services delivery labor
+Q2F-002504,2026_Q2_Forecast,2026-09-01,A5020,D03,R04,Services,109253.65,Services delivery labor
+Q2F-002505,2026_Q2_Forecast,2026-09-01,A5030,D03,R01,Services,36765.54,Services subcontractors
+Q2F-002506,2026_Q2_Forecast,2026-09-01,A5030,D03,R02,Services,28678.06,Services subcontractors
+Q2F-002507,2026_Q2_Forecast,2026-09-01,A5030,D03,R03,Services,44878.53,Services subcontractors
+Q2F-002508,2026_Q2_Forecast,2026-09-01,A5030,D03,R04,Services,11825.52,Services subcontractors
+Q2F-002509,2026_Q2_Forecast,2026-09-01,A5040,D03,R01,Services,9328.57,Project travel and other
+Q2F-002510,2026_Q2_Forecast,2026-09-01,A5040,D03,R02,Services,7276.52,Project travel and other
+Q2F-002511,2026_Q2_Forecast,2026-09-01,A5040,D03,R03,Services,11387.09,Project travel and other
+Q2F-002512,2026_Q2_Forecast,2026-09-01,A5040,D03,R04,Services,3000.51,Project travel and other
+Q2F-002513,2026_Q2_Forecast,2026-09-01,A6100,D04,R01,Corporate,531962.06,Sales compensation
+Q2F-002514,2026_Q2_Forecast,2026-09-01,A6100,D04,R02,Corporate,352195.57,Sales compensation
+Q2F-002515,2026_Q2_Forecast,2026-09-01,A6100,D04,R03,Corporate,571706.35,Sales compensation
+Q2F-002516,2026_Q2_Forecast,2026-09-01,A6100,D04,R04,Corporate,150416.86,Sales compensation
+Q2F-002517,2026_Q2_Forecast,2026-09-01,A6110,D04,R01,Corporate,183435.19,Sales commissions
+Q2F-002518,2026_Q2_Forecast,2026-09-01,A6110,D04,R02,Corporate,121446.75,Sales commissions
+Q2F-002519,2026_Q2_Forecast,2026-09-01,A6110,D04,R03,Corporate,197140.12,Sales commissions
+Q2F-002520,2026_Q2_Forecast,2026-09-01,A6110,D04,R04,Corporate,51867.88,Sales commissions
+Q2F-002521,2026_Q2_Forecast,2026-09-01,A6120,D05,R01,Corporate,73374.08,Marketing compensation
+Q2F-002522,2026_Q2_Forecast,2026-09-01,A6120,D05,R02,Corporate,48578.7,Marketing compensation
+Q2F-002523,2026_Q2_Forecast,2026-09-01,A6120,D05,R03,Corporate,78856.05,Marketing compensation
+Q2F-002524,2026_Q2_Forecast,2026-09-01,A6120,D05,R04,Corporate,20747.15,Marketing compensation
+Q2F-002525,2026_Q2_Forecast,2026-09-01,A6130,D05,R01,Corporate,128404.63,Marketing programs
+Q2F-002526,2026_Q2_Forecast,2026-09-01,A6130,D05,R02,Corporate,85012.72,Marketing programs
+Q2F-002527,2026_Q2_Forecast,2026-09-01,A6130,D05,R03,Corporate,137998.08,Marketing programs
+Q2F-002528,2026_Q2_Forecast,2026-09-01,A6130,D05,R04,Corporate,36307.53,Marketing programs
+Q2F-002529,2026_Q2_Forecast,2026-09-01,A6200,D06,R01,Corporate,827317.51,Product and engineering compensation
+Q2F-002530,2026_Q2_Forecast,2026-09-01,A6200,D06,R02,Corporate,547741.25,Product and engineering compensation
+Q2F-002531,2026_Q2_Forecast,2026-09-01,A6200,D06,R03,Corporate,889128.59,Product and engineering compensation
+Q2F-002532,2026_Q2_Forecast,2026-09-01,A6200,D06,R04,Corporate,233931.15,Product and engineering compensation
+Q2F-002533,2026_Q2_Forecast,2026-09-01,A6210,D06,R01,Corporate,102252.73,Engineering tools
+Q2F-002534,2026_Q2_Forecast,2026-09-01,A6210,D06,R02,Corporate,67698.36,Engineering tools
+Q2F-002535,2026_Q2_Forecast,2026-09-01,A6210,D06,R03,Corporate,109892.3,Engineering tools
+Q2F-002536,2026_Q2_Forecast,2026-09-01,A6210,D06,R04,Corporate,28912.83,Engineering tools
+Q2F-002537,2026_Q2_Forecast,2026-09-01,A6300,D07,R01,Corporate,357037.6,G&A compensation
+Q2F-002538,2026_Q2_Forecast,2026-09-01,A6300,D07,R02,Corporate,236383.51,G&A compensation
+Q2F-002539,2026_Q2_Forecast,2026-09-01,A6300,D07,R03,Corporate,383712.82,G&A compensation
+Q2F-002540,2026_Q2_Forecast,2026-09-01,A6300,D07,R04,Corporate,100955.46,G&A compensation
+Q2F-002541,2026_Q2_Forecast,2026-09-01,A6310,D10,R01,Corporate,86181.49,Facilities and workplace
+Q2F-002542,2026_Q2_Forecast,2026-09-01,A6310,D10,R02,Corporate,57058.09,Facilities and workplace
+Q2F-002543,2026_Q2_Forecast,2026-09-01,A6310,D10,R03,Corporate,92620.34,Facilities and workplace
+Q2F-002544,2026_Q2_Forecast,2026-09-01,A6310,D10,R04,Corporate,24368.55,Facilities and workplace
+Q2F-002545,2026_Q2_Forecast,2026-09-01,A6320,D10,R01,Corporate,61558.21,Corporate IT and software
+Q2F-002546,2026_Q2_Forecast,2026-09-01,A6320,D10,R02,Corporate,40755.78,Corporate IT and software
+Q2F-002547,2026_Q2_Forecast,2026-09-01,A6320,D10,R03,Corporate,66157.38,Corporate IT and software
+Q2F-002548,2026_Q2_Forecast,2026-09-01,A6320,D10,R04,Corporate,17406.11,Corporate IT and software
+Q2F-002549,2026_Q2_Forecast,2026-09-01,A6330,D07,R01,Corporate,49246.57,Professional fees
+Q2F-002550,2026_Q2_Forecast,2026-09-01,A6330,D07,R02,Corporate,32604.62,Professional fees
+Q2F-002551,2026_Q2_Forecast,2026-09-01,A6330,D07,R03,Corporate,52925.91,Professional fees
+Q2F-002552,2026_Q2_Forecast,2026-09-01,A6330,D07,R04,Corporate,13924.88,Professional fees
+Q2F-002553,2026_Q2_Forecast,2026-09-01,A6340,D08,R01,Corporate,18467.46,Recruiting
+Q2F-002554,2026_Q2_Forecast,2026-09-01,A6340,D08,R02,Corporate,12226.73,Recruiting
+Q2F-002555,2026_Q2_Forecast,2026-09-01,A6340,D08,R03,Corporate,19847.21,Recruiting
+Q2F-002556,2026_Q2_Forecast,2026-09-01,A6340,D08,R04,Corporate,5221.84,Recruiting
+Q2F-002557,2026_Q2_Forecast,2026-09-01,A6350,D07,R01,Corporate,24623.28,Corporate travel and entertainment
+Q2F-002558,2026_Q2_Forecast,2026-09-01,A6350,D07,R02,Corporate,16302.31,Corporate travel and entertainment
+Q2F-002559,2026_Q2_Forecast,2026-09-01,A6350,D07,R03,Corporate,26462.95,Corporate travel and entertainment
+Q2F-002560,2026_Q2_Forecast,2026-09-01,A6350,D07,R04,Corporate,6962.45,Corporate travel and entertainment
+Q2F-002561,2026_Q2_Forecast,2026-09-01,A6360,D07,R01,Corporate,18467.46,Bad debt expense
+Q2F-002562,2026_Q2_Forecast,2026-09-01,A6360,D07,R02,Corporate,12226.73,Bad debt expense
+Q2F-002563,2026_Q2_Forecast,2026-09-01,A6360,D07,R03,Corporate,19847.21,Bad debt expense
+Q2F-002564,2026_Q2_Forecast,2026-09-01,A6360,D07,R04,Corporate,5221.84,Bad debt expense
+Q2F-002565,2026_Q2_Forecast,2026-09-01,A6370,D10,R02,Corporate,224549.98,Depreciation and amortization
+Q2F-002566,2026_Q2_Forecast,2026-10-01,A4010,D00,R01,Services,390109.48,Recognized services revenue from project delivery
+Q2F-002567,2026_Q2_Forecast,2026-10-01,A4010,D00,R01,Services,167189.78,Recognized services revenue from project delivery
+Q2F-002568,2026_Q2_Forecast,2026-10-01,A4010,D00,R01,Services,125392.33,Recognized services revenue from project delivery
+Q2F-002569,2026_Q2_Forecast,2026-10-01,A4020,D00,R01,Services,13932.49,Recognized services revenue from project delivery
+Q2F-002570,2026_Q2_Forecast,2026-10-01,A4010,D00,R02,Services,297300.26,Recognized services revenue from project delivery
+Q2F-002571,2026_Q2_Forecast,2026-10-01,A4010,D00,R02,Services,127414.4,Recognized services revenue from project delivery
+Q2F-002572,2026_Q2_Forecast,2026-10-01,A4010,D00,R02,Services,95560.8,Recognized services revenue from project delivery
+Q2F-002573,2026_Q2_Forecast,2026-10-01,A4020,D00,R02,Services,10617.87,Recognized services revenue from project delivery
+Q2F-002574,2026_Q2_Forecast,2026-10-01,A4010,D00,R03,Services,491233.08,Recognized services revenue from project delivery
+Q2F-002575,2026_Q2_Forecast,2026-10-01,A4010,D00,R03,Services,210528.46,Recognized services revenue from project delivery
+Q2F-002576,2026_Q2_Forecast,2026-10-01,A4010,D00,R03,Services,157896.35,Recognized services revenue from project delivery
+Q2F-002577,2026_Q2_Forecast,2026-10-01,A4020,D00,R03,Services,17544.03,Recognized services revenue from project delivery
+Q2F-002578,2026_Q2_Forecast,2026-10-01,A4010,D00,R04,Services,121994.54,Recognized services revenue from project delivery
+Q2F-002579,2026_Q2_Forecast,2026-10-01,A4010,D00,R04,Services,52283.37,Recognized services revenue from project delivery
+Q2F-002580,2026_Q2_Forecast,2026-10-01,A4010,D00,R04,Services,39212.53,Recognized services revenue from project delivery
+Q2F-002581,2026_Q2_Forecast,2026-10-01,A4020,D00,R04,Services,4356.95,Recognized services revenue from project delivery
+Q2F-002582,2026_Q2_Forecast,2026-10-01,A5020,D03,R01,Services,431210.31,Services delivery labor
+Q2F-002583,2026_Q2_Forecast,2026-10-01,A5020,D03,R02,Services,328622.97,Services delivery labor
+Q2F-002584,2026_Q2_Forecast,2026-10-01,A5020,D03,R03,Services,542987.99,Services delivery labor
+Q2F-002585,2026_Q2_Forecast,2026-10-01,A5020,D03,R04,Services,134847.53,Services delivery labor
+Q2F-002586,2026_Q2_Forecast,2026-10-01,A5030,D03,R01,Services,46673.81,Services subcontractors
+Q2F-002587,2026_Q2_Forecast,2026-10-01,A5030,D03,R02,Services,35569.85,Services subcontractors
+Q2F-002588,2026_Q2_Forecast,2026-10-01,A5030,D03,R03,Services,58772.53,Services subcontractors
+Q2F-002589,2026_Q2_Forecast,2026-10-01,A5030,D03,R04,Services,14595.78,Services subcontractors
+Q2F-002590,2026_Q2_Forecast,2026-10-01,A5040,D03,R01,Services,11842.61,Project travel and other
+Q2F-002591,2026_Q2_Forecast,2026-10-01,A5040,D03,R02,Services,9025.19,Project travel and other
+Q2F-002592,2026_Q2_Forecast,2026-10-01,A5040,D03,R03,Services,14912.43,Project travel and other
+Q2F-002593,2026_Q2_Forecast,2026-10-01,A5040,D03,R04,Services,3703.4,Project travel and other
+Q2F-002594,2026_Q2_Forecast,2026-10-01,A6100,D04,R01,Corporate,556806.07,Sales compensation
+Q2F-002595,2026_Q2_Forecast,2026-10-01,A6100,D04,R02,Corporate,368644.02,Sales compensation
+Q2F-002596,2026_Q2_Forecast,2026-10-01,A6100,D04,R03,Corporate,598406.52,Sales compensation
+Q2F-002597,2026_Q2_Forecast,2026-10-01,A6100,D04,R04,Corporate,157441.71,Sales compensation
+Q2F-002598,2026_Q2_Forecast,2026-10-01,A6110,D04,R01,Corporate,192002.09,Sales commissions
+Q2F-002599,2026_Q2_Forecast,2026-10-01,A6110,D04,R02,Corporate,127118.63,Sales commissions
+Q2F-002600,2026_Q2_Forecast,2026-10-01,A6110,D04,R03,Corporate,206347.08,Sales commissions
+Q2F-002601,2026_Q2_Forecast,2026-10-01,A6110,D04,R04,Corporate,54290.24,Sales commissions
+Q2F-002602,2026_Q2_Forecast,2026-10-01,A6120,D05,R01,Corporate,76800.84,Marketing compensation
+Q2F-002603,2026_Q2_Forecast,2026-10-01,A6120,D05,R02,Corporate,50847.45,Marketing compensation
+Q2F-002604,2026_Q2_Forecast,2026-10-01,A6120,D05,R03,Corporate,82538.83,Marketing compensation
+Q2F-002605,2026_Q2_Forecast,2026-10-01,A6120,D05,R04,Corporate,21716.1,Marketing compensation
+Q2F-002606,2026_Q2_Forecast,2026-10-01,A6130,D05,R01,Corporate,134401.46,Marketing programs
+Q2F-002607,2026_Q2_Forecast,2026-10-01,A6130,D05,R02,Corporate,88983.04,Marketing programs
+Q2F-002608,2026_Q2_Forecast,2026-10-01,A6130,D05,R03,Corporate,144442.95,Marketing programs
+Q2F-002609,2026_Q2_Forecast,2026-10-01,A6130,D05,R04,Corporate,38003.18,Marketing programs
+Q2F-002610,2026_Q2_Forecast,2026-10-01,A6200,D06,R01,Corporate,865955.38,Product and engineering compensation
+Q2F-002611,2026_Q2_Forecast,2026-10-01,A6200,D06,R02,Corporate,573322.18,Product and engineering compensation
+Q2F-002612,2026_Q2_Forecast,2026-10-01,A6200,D06,R03,Corporate,930653.2,Product and engineering compensation
+Q2F-002613,2026_Q2_Forecast,2026-10-01,A6200,D06,R04,Corporate,244856.35,Product and engineering compensation
+Q2F-002614,2026_Q2_Forecast,2026-10-01,A6210,D06,R01,Corporate,107028.19,Engineering tools
+Q2F-002615,2026_Q2_Forecast,2026-10-01,A6210,D06,R02,Corporate,70860.05,Engineering tools
+Q2F-002616,2026_Q2_Forecast,2026-10-01,A6210,D06,R03,Corporate,115024.55,Engineering tools
+Q2F-002617,2026_Q2_Forecast,2026-10-01,A6210,D06,R04,Corporate,30263.15,Engineering tools
+Q2F-002618,2026_Q2_Forecast,2026-10-01,A6300,D07,R01,Corporate,373712.18,G&A compensation
+Q2F-002619,2026_Q2_Forecast,2026-10-01,A6300,D07,R02,Corporate,247423.24,G&A compensation
+Q2F-002620,2026_Q2_Forecast,2026-10-01,A6300,D07,R03,Corporate,401633.21,G&A compensation
+Q2F-002621,2026_Q2_Forecast,2026-10-01,A6300,D07,R04,Corporate,105670.33,G&A compensation
+Q2F-002622,2026_Q2_Forecast,2026-10-01,A6310,D10,R01,Corporate,90206.39,Facilities and workplace
+Q2F-002623,2026_Q2_Forecast,2026-10-01,A6310,D10,R02,Corporate,59722.85,Facilities and workplace
+Q2F-002624,2026_Q2_Forecast,2026-10-01,A6310,D10,R03,Corporate,96945.95,Facilities and workplace
+Q2F-002625,2026_Q2_Forecast,2026-10-01,A6310,D10,R04,Corporate,25506.63,Facilities and workplace
+Q2F-002626,2026_Q2_Forecast,2026-10-01,A6320,D10,R01,Corporate,64433.13,Corporate IT and software
+Q2F-002627,2026_Q2_Forecast,2026-10-01,A6320,D10,R02,Corporate,42659.18,Corporate IT and software
+Q2F-002628,2026_Q2_Forecast,2026-10-01,A6320,D10,R03,Corporate,69247.1,Corporate IT and software
+Q2F-002629,2026_Q2_Forecast,2026-10-01,A6320,D10,R04,Corporate,18219.03,Corporate IT and software
+Q2F-002630,2026_Q2_Forecast,2026-10-01,A6330,D07,R01,Corporate,51546.51,Professional fees
+Q2F-002631,2026_Q2_Forecast,2026-10-01,A6330,D07,R02,Corporate,34127.34,Professional fees
+Q2F-002632,2026_Q2_Forecast,2026-10-01,A6330,D07,R03,Corporate,55397.68,Professional fees
+Q2F-002633,2026_Q2_Forecast,2026-10-01,A6330,D07,R04,Corporate,14575.22,Professional fees
+Q2F-002634,2026_Q2_Forecast,2026-10-01,A6340,D08,R01,Corporate,19329.94,Recruiting
+Q2F-002635,2026_Q2_Forecast,2026-10-01,A6340,D08,R02,Corporate,12797.75,Recruiting
+Q2F-002636,2026_Q2_Forecast,2026-10-01,A6340,D08,R03,Corporate,20774.13,Recruiting
+Q2F-002637,2026_Q2_Forecast,2026-10-01,A6340,D08,R04,Corporate,5465.71,Recruiting
+Q2F-002638,2026_Q2_Forecast,2026-10-01,A6350,D07,R01,Corporate,25773.25,Corporate travel and entertainment
+Q2F-002639,2026_Q2_Forecast,2026-10-01,A6350,D07,R02,Corporate,17063.67,Corporate travel and entertainment
+Q2F-002640,2026_Q2_Forecast,2026-10-01,A6350,D07,R03,Corporate,27698.84,Corporate travel and entertainment
+Q2F-002641,2026_Q2_Forecast,2026-10-01,A6350,D07,R04,Corporate,7287.62,Corporate travel and entertainment
+Q2F-002642,2026_Q2_Forecast,2026-10-01,A6360,D07,R01,Corporate,19329.94,Bad debt expense
+Q2F-002643,2026_Q2_Forecast,2026-10-01,A6360,D07,R02,Corporate,12797.75,Bad debt expense
+Q2F-002644,2026_Q2_Forecast,2026-10-01,A6360,D07,R03,Corporate,20774.13,Bad debt expense
+Q2F-002645,2026_Q2_Forecast,2026-10-01,A6360,D07,R04,Corporate,5465.71,Bad debt expense
+Q2F-002646,2026_Q2_Forecast,2026-10-01,A6370,D10,R02,Corporate,235037.04,Depreciation and amortization
+Q2F-002647,2026_Q2_Forecast,2026-11-01,A4010,D00,R01,Services,412708.15,Recognized services revenue from project delivery
+Q2F-002648,2026_Q2_Forecast,2026-11-01,A4010,D00,R01,Services,176874.92,Recognized services revenue from project delivery
+Q2F-002649,2026_Q2_Forecast,2026-11-01,A4010,D00,R01,Services,132656.19,Recognized services revenue from project delivery
+Q2F-002650,2026_Q2_Forecast,2026-11-01,A4020,D00,R01,Services,14739.58,Recognized services revenue from project delivery
+Q2F-002651,2026_Q2_Forecast,2026-11-01,A4010,D00,R02,Services,330499.34,Recognized services revenue from project delivery
+Q2F-002652,2026_Q2_Forecast,2026-11-01,A4010,D00,R02,Services,141642.57,Recognized services revenue from project delivery
+Q2F-002653,2026_Q2_Forecast,2026-11-01,A4010,D00,R02,Services,106231.93,Recognized services revenue from project delivery
+Q2F-002654,2026_Q2_Forecast,2026-11-01,A4020,D00,R02,Services,11803.55,Recognized services revenue from project delivery
+Q2F-002655,2026_Q2_Forecast,2026-11-01,A4010,D00,R03,Services,530427.48,Recognized services revenue from project delivery
+Q2F-002656,2026_Q2_Forecast,2026-11-01,A4010,D00,R03,Services,227326.06,Recognized services revenue from project delivery
+Q2F-002657,2026_Q2_Forecast,2026-11-01,A4010,D00,R03,Services,170494.55,Recognized services revenue from project delivery
+Q2F-002658,2026_Q2_Forecast,2026-11-01,A4020,D00,R03,Services,18943.83,Recognized services revenue from project delivery
+Q2F-002659,2026_Q2_Forecast,2026-11-01,A4010,D00,R04,Services,142121.66,Recognized services revenue from project delivery
+Q2F-002660,2026_Q2_Forecast,2026-11-01,A4010,D00,R04,Services,60909.28,Recognized services revenue from project delivery
+Q2F-002661,2026_Q2_Forecast,2026-11-01,A4010,D00,R04,Services,45681.96,Recognized services revenue from project delivery
+Q2F-002662,2026_Q2_Forecast,2026-11-01,A4020,D00,R04,Services,5075.78,Recognized services revenue from project delivery
+Q2F-002663,2026_Q2_Forecast,2026-11-01,A5020,D03,R01,Services,456189.9,Services delivery labor
+Q2F-002664,2026_Q2_Forecast,2026-11-01,A5020,D03,R02,Services,365319.81,Services delivery labor
+Q2F-002665,2026_Q2_Forecast,2026-11-01,A5020,D03,R03,Services,586311.8,Services delivery labor
+Q2F-002666,2026_Q2_Forecast,2026-11-01,A5020,D03,R04,Services,157095.19,Services delivery labor
+Q2F-002667,2026_Q2_Forecast,2026-11-01,A5030,D03,R01,Services,49377.58,Services subcontractors
+Q2F-002668,2026_Q2_Forecast,2026-11-01,A5030,D03,R02,Services,39541.89,Services subcontractors
+Q2F-002669,2026_Q2_Forecast,2026-11-01,A5030,D03,R03,Services,63461.86,Services subcontractors
+Q2F-002670,2026_Q2_Forecast,2026-11-01,A5030,D03,R04,Services,17003.84,Services subcontractors
+Q2F-002671,2026_Q2_Forecast,2026-11-01,A5040,D03,R01,Services,12528.64,Project travel and other
+Q2F-002672,2026_Q2_Forecast,2026-11-01,A5040,D03,R02,Services,10033.02,Project travel and other
+Q2F-002673,2026_Q2_Forecast,2026-11-01,A5040,D03,R03,Services,16102.26,Project travel and other
+Q2F-002674,2026_Q2_Forecast,2026-11-01,A5040,D03,R04,Services,4314.41,Project travel and other
+Q2F-002675,2026_Q2_Forecast,2026-11-01,A6100,D04,R01,Corporate,566496.6,Sales compensation
+Q2F-002676,2026_Q2_Forecast,2026-11-01,A6100,D04,R02,Corporate,375059.82,Sales compensation
+Q2F-002677,2026_Q2_Forecast,2026-11-01,A6100,D04,R03,Corporate,608821.06,Sales compensation
+Q2F-002678,2026_Q2_Forecast,2026-11-01,A6100,D04,R04,Corporate,160181.81,Sales compensation
+Q2F-002679,2026_Q2_Forecast,2026-11-01,A6110,D04,R01,Corporate,195343.66,Sales commissions
+Q2F-002680,2026_Q2_Forecast,2026-11-01,A6110,D04,R02,Corporate,129330.97,Sales commissions
+Q2F-002681,2026_Q2_Forecast,2026-11-01,A6110,D04,R03,Corporate,209938.3,Sales commissions
+Q2F-002682,2026_Q2_Forecast,2026-11-01,A6110,D04,R04,Corporate,55235.1,Sales commissions
+Q2F-002683,2026_Q2_Forecast,2026-11-01,A6120,D05,R01,Corporate,78137.46,Marketing compensation
+Q2F-002684,2026_Q2_Forecast,2026-11-01,A6120,D05,R02,Corporate,51732.39,Marketing compensation
+Q2F-002685,2026_Q2_Forecast,2026-11-01,A6120,D05,R03,Corporate,83975.32,Marketing compensation
+Q2F-002686,2026_Q2_Forecast,2026-11-01,A6120,D05,R04,Corporate,22094.04,Marketing compensation
+Q2F-002687,2026_Q2_Forecast,2026-11-01,A6130,D05,R01,Corporate,136740.56,Marketing programs
+Q2F-002688,2026_Q2_Forecast,2026-11-01,A6130,D05,R02,Corporate,90531.68,Marketing programs
+Q2F-002689,2026_Q2_Forecast,2026-11-01,A6130,D05,R03,Corporate,146956.81,Marketing programs
+Q2F-002690,2026_Q2_Forecast,2026-11-01,A6130,D05,R04,Corporate,38664.57,Marketing programs
+Q2F-002691,2026_Q2_Forecast,2026-11-01,A6200,D06,R01,Corporate,881026.29,Product and engineering compensation
+Q2F-002692,2026_Q2_Forecast,2026-11-01,A6200,D06,R02,Corporate,583300.16,Product and engineering compensation
+Q2F-002693,2026_Q2_Forecast,2026-11-01,A6200,D06,R03,Corporate,946850.09,Product and engineering compensation
+Q2F-002694,2026_Q2_Forecast,2026-11-01,A6200,D06,R04,Corporate,249117.78,Product and engineering compensation
+Q2F-002695,2026_Q2_Forecast,2026-11-01,A6210,D06,R01,Corporate,108890.89,Engineering tools
+Q2F-002696,2026_Q2_Forecast,2026-11-01,A6210,D06,R02,Corporate,72093.28,Engineering tools
+Q2F-002697,2026_Q2_Forecast,2026-11-01,A6210,D06,R03,Corporate,117026.42,Engineering tools
+Q2F-002698,2026_Q2_Forecast,2026-11-01,A6210,D06,R04,Corporate,30789.83,Engineering tools
+Q2F-002699,2026_Q2_Forecast,2026-11-01,A6300,D07,R01,Corporate,380216.19,G&A compensation
+Q2F-002700,2026_Q2_Forecast,2026-11-01,A6300,D07,R02,Corporate,251729.34,G&A compensation
+Q2F-002701,2026_Q2_Forecast,2026-11-01,A6300,D07,R03,Corporate,408623.15,G&A compensation
+Q2F-002702,2026_Q2_Forecast,2026-11-01,A6300,D07,R04,Corporate,107509.4,G&A compensation
+Q2F-002703,2026_Q2_Forecast,2026-11-01,A6310,D10,R01,Corporate,91776.32,Facilities and workplace
+Q2F-002704,2026_Q2_Forecast,2026-11-01,A6310,D10,R02,Corporate,60762.25,Facilities and workplace
+Q2F-002705,2026_Q2_Forecast,2026-11-01,A6310,D10,R03,Corporate,98633.17,Facilities and workplace
+Q2F-002706,2026_Q2_Forecast,2026-11-01,A6310,D10,R04,Corporate,25950.55,Facilities and workplace
+Q2F-002707,2026_Q2_Forecast,2026-11-01,A6320,D10,R01,Corporate,65554.52,Corporate IT and software
+Q2F-002708,2026_Q2_Forecast,2026-11-01,A6320,D10,R02,Corporate,43401.61,Corporate IT and software
+Q2F-002709,2026_Q2_Forecast,2026-11-01,A6320,D10,R03,Corporate,70452.27,Corporate IT and software
+Q2F-002710,2026_Q2_Forecast,2026-11-01,A6320,D10,R04,Corporate,18536.1,Corporate IT and software
+Q2F-002711,2026_Q2_Forecast,2026-11-01,A6330,D07,R01,Corporate,52443.61,Professional fees
+Q2F-002712,2026_Q2_Forecast,2026-11-01,A6330,D07,R02,Corporate,34721.29,Professional fees
+Q2F-002713,2026_Q2_Forecast,2026-11-01,A6330,D07,R03,Corporate,56361.81,Professional fees
+Q2F-002714,2026_Q2_Forecast,2026-11-01,A6330,D07,R04,Corporate,14828.89,Professional fees
+Q2F-002715,2026_Q2_Forecast,2026-11-01,A6340,D08,R01,Corporate,19666.35,Recruiting
+Q2F-002716,2026_Q2_Forecast,2026-11-01,A6340,D08,R02,Corporate,13020.48,Recruiting
+Q2F-002717,2026_Q2_Forecast,2026-11-01,A6340,D08,R03,Corporate,21135.68,Recruiting
+Q2F-002718,2026_Q2_Forecast,2026-11-01,A6340,D08,R04,Corporate,5560.84,Recruiting
+Q2F-002719,2026_Q2_Forecast,2026-11-01,A6350,D07,R01,Corporate,26221.81,Corporate travel and entertainment
+Q2F-002720,2026_Q2_Forecast,2026-11-01,A6350,D07,R02,Corporate,17360.64,Corporate travel and entertainment
+Q2F-002721,2026_Q2_Forecast,2026-11-01,A6350,D07,R03,Corporate,28180.91,Corporate travel and entertainment
+Q2F-002722,2026_Q2_Forecast,2026-11-01,A6350,D07,R04,Corporate,7414.44,Corporate travel and entertainment
+Q2F-002723,2026_Q2_Forecast,2026-11-01,A6360,D07,R01,Corporate,19666.35,Bad debt expense
+Q2F-002724,2026_Q2_Forecast,2026-11-01,A6360,D07,R02,Corporate,13020.48,Bad debt expense
+Q2F-002725,2026_Q2_Forecast,2026-11-01,A6360,D07,R03,Corporate,21135.68,Bad debt expense
+Q2F-002726,2026_Q2_Forecast,2026-11-01,A6360,D07,R04,Corporate,5560.84,Bad debt expense
+Q2F-002727,2026_Q2_Forecast,2026-11-01,A6370,D10,R02,Corporate,239127.58,Depreciation and amortization
+Q2F-002728,2026_Q2_Forecast,2026-12-01,A4010,D00,R01,Services,260309.59,Recognized services revenue from project delivery
+Q2F-002729,2026_Q2_Forecast,2026-12-01,A4010,D00,R01,Services,111561.25,Recognized services revenue from project delivery
+Q2F-002730,2026_Q2_Forecast,2026-12-01,A4010,D00,R01,Services,83670.94,Recognized services revenue from project delivery
+Q2F-002731,2026_Q2_Forecast,2026-12-01,A4020,D00,R01,Services,9296.77,Recognized services revenue from project delivery
+Q2F-002732,2026_Q2_Forecast,2026-12-01,A4010,D00,R02,Services,224417.59,Recognized services revenue from project delivery
+Q2F-002733,2026_Q2_Forecast,2026-12-01,A4010,D00,R02,Services,96178.97,Recognized services revenue from project delivery
+Q2F-002734,2026_Q2_Forecast,2026-12-01,A4010,D00,R02,Services,72134.22,Recognized services revenue from project delivery
+Q2F-002735,2026_Q2_Forecast,2026-12-01,A4020,D00,R02,Services,8014.91,Recognized services revenue from project delivery
+Q2F-002736,2026_Q2_Forecast,2026-12-01,A4010,D00,R03,Services,345881.35,Recognized services revenue from project delivery
+Q2F-002737,2026_Q2_Forecast,2026-12-01,A4010,D00,R03,Services,148234.86,Recognized services revenue from project delivery
+Q2F-002738,2026_Q2_Forecast,2026-12-01,A4010,D00,R03,Services,111176.15,Recognized services revenue from project delivery
+Q2F-002739,2026_Q2_Forecast,2026-12-01,A4020,D00,R03,Services,12352.9,Recognized services revenue from project delivery
+Q2F-002740,2026_Q2_Forecast,2026-12-01,A4010,D00,R04,Services,95687.41,Recognized services revenue from project delivery
+Q2F-002741,2026_Q2_Forecast,2026-12-01,A4010,D00,R04,Services,41008.89,Recognized services revenue from project delivery
+Q2F-002742,2026_Q2_Forecast,2026-12-01,A4010,D00,R04,Services,30756.67,Recognized services revenue from project delivery
+Q2F-002743,2026_Q2_Forecast,2026-12-01,A4020,D00,R04,Services,3417.41,Recognized services revenue from project delivery
+Q2F-002744,2026_Q2_Forecast,2026-12-01,A5020,D03,R01,Services,287735.06,Services delivery labor
+Q2F-002745,2026_Q2_Forecast,2026-12-01,A5020,D03,R02,Services,248061.58,Services delivery labor
+Q2F-002746,2026_Q2_Forecast,2026-12-01,A5020,D03,R03,Services,382322.41,Services delivery labor
+Q2F-002747,2026_Q2_Forecast,2026-12-01,A5020,D03,R04,Services,105768.78,Services delivery labor
+Q2F-002748,2026_Q2_Forecast,2026-12-01,A5030,D03,R01,Services,31144.18,Services subcontractors
+Q2F-002749,2026_Q2_Forecast,2026-12-01,A5030,D03,R02,Services,26849.96,Services subcontractors
+Q2F-002750,2026_Q2_Forecast,2026-12-01,A5030,D03,R03,Services,41382.23,Services subcontractors
+Q2F-002751,2026_Q2_Forecast,2026-12-01,A5030,D03,R04,Services,11448.32,Services subcontractors
+Q2F-002752,2026_Q2_Forecast,2026-12-01,A5040,D03,R01,Services,7902.26,Project travel and other
+Q2F-002753,2026_Q2_Forecast,2026-12-01,A5040,D03,R02,Services,6812.68,Project travel and other
+Q2F-002754,2026_Q2_Forecast,2026-12-01,A5040,D03,R03,Services,10499.97,Project travel and other
+Q2F-002755,2026_Q2_Forecast,2026-12-01,A5040,D03,R04,Services,2904.79,Project travel and other
+Q2F-002756,2026_Q2_Forecast,2026-12-01,A6100,D04,R01,Corporate,532147.31,Sales compensation
+Q2F-002757,2026_Q2_Forecast,2026-12-01,A6100,D04,R02,Corporate,352318.22,Sales compensation
+Q2F-002758,2026_Q2_Forecast,2026-12-01,A6100,D04,R03,Corporate,571905.45,Sales compensation
+Q2F-002759,2026_Q2_Forecast,2026-12-01,A6100,D04,R04,Corporate,150469.24,Sales compensation
+Q2F-002760,2026_Q2_Forecast,2026-12-01,A6110,D04,R01,Corporate,183499.07,Sales commissions
+Q2F-002761,2026_Q2_Forecast,2026-12-01,A6110,D04,R02,Corporate,121489.04,Sales commissions
+Q2F-002762,2026_Q2_Forecast,2026-12-01,A6110,D04,R03,Corporate,197208.77,Sales commissions
+Q2F-002763,2026_Q2_Forecast,2026-12-01,A6110,D04,R04,Corporate,51885.96,Sales commissions
+Q2F-002764,2026_Q2_Forecast,2026-12-01,A6120,D05,R01,Corporate,73399.63,Marketing compensation
+Q2F-002765,2026_Q2_Forecast,2026-12-01,A6120,D05,R02,Corporate,48595.62,Marketing compensation
+Q2F-002766,2026_Q2_Forecast,2026-12-01,A6120,D05,R03,Corporate,78883.51,Marketing compensation
+Q2F-002767,2026_Q2_Forecast,2026-12-01,A6120,D05,R04,Corporate,20754.37,Marketing compensation
+Q2F-002768,2026_Q2_Forecast,2026-12-01,A6130,D05,R01,Corporate,128449.35,Marketing programs
+Q2F-002769,2026_Q2_Forecast,2026-12-01,A6130,D05,R02,Corporate,85042.33,Marketing programs
+Q2F-002770,2026_Q2_Forecast,2026-12-01,A6130,D05,R03,Corporate,138046.14,Marketing programs
+Q2F-002771,2026_Q2_Forecast,2026-12-01,A6130,D05,R04,Corporate,36320.16,Marketing programs
+Q2F-002772,2026_Q2_Forecast,2026-12-01,A6200,D06,R01,Corporate,827605.62,Product and engineering compensation
+Q2F-002773,2026_Q2_Forecast,2026-12-01,A6200,D06,R02,Corporate,547932,Product and engineering compensation
+Q2F-002774,2026_Q2_Forecast,2026-12-01,A6200,D06,R03,Corporate,889438.22,Product and engineering compensation
+Q2F-002775,2026_Q2_Forecast,2026-12-01,A6200,D06,R04,Corporate,234012.62,Product and engineering compensation
+Q2F-002776,2026_Q2_Forecast,2026-12-01,A6210,D06,R01,Corporate,102288.34,Engineering tools
+Q2F-002777,2026_Q2_Forecast,2026-12-01,A6210,D06,R02,Corporate,67721.93,Engineering tools
+Q2F-002778,2026_Q2_Forecast,2026-12-01,A6210,D06,R03,Corporate,109930.57,Engineering tools
+Q2F-002779,2026_Q2_Forecast,2026-12-01,A6210,D06,R04,Corporate,28922.9,Engineering tools
+Q2F-002780,2026_Q2_Forecast,2026-12-01,A6300,D07,R01,Corporate,357161.94,G&A compensation
+Q2F-002781,2026_Q2_Forecast,2026-12-01,A6300,D07,R02,Corporate,236465.83,G&A compensation
+Q2F-002782,2026_Q2_Forecast,2026-12-01,A6300,D07,R03,Corporate,383846.45,G&A compensation
+Q2F-002783,2026_Q2_Forecast,2026-12-01,A6300,D07,R04,Corporate,100990.61,G&A compensation
+Q2F-002784,2026_Q2_Forecast,2026-12-01,A6310,D10,R01,Corporate,86211.5,Facilities and workplace
+Q2F-002785,2026_Q2_Forecast,2026-12-01,A6310,D10,R02,Corporate,57077.96,Facilities and workplace
+Q2F-002786,2026_Q2_Forecast,2026-12-01,A6310,D10,R03,Corporate,92652.59,Facilities and workplace
+Q2F-002787,2026_Q2_Forecast,2026-12-01,A6310,D10,R04,Corporate,24377.05,Facilities and workplace
+Q2F-002788,2026_Q2_Forecast,2026-12-01,A6320,D10,R01,Corporate,61579.64,Corporate IT and software
+Q2F-002789,2026_Q2_Forecast,2026-12-01,A6320,D10,R02,Corporate,40769.97,Corporate IT and software
+Q2F-002790,2026_Q2_Forecast,2026-12-01,A6320,D10,R03,Corporate,66180.42,Corporate IT and software
+Q2F-002791,2026_Q2_Forecast,2026-12-01,A6320,D10,R04,Corporate,17412.18,Corporate IT and software
+Q2F-002792,2026_Q2_Forecast,2026-12-01,A6330,D07,R01,Corporate,49263.72,Professional fees
+Q2F-002793,2026_Q2_Forecast,2026-12-01,A6330,D07,R02,Corporate,32615.98,Professional fees
+Q2F-002794,2026_Q2_Forecast,2026-12-01,A6330,D07,R03,Corporate,52944.34,Professional fees
+Q2F-002795,2026_Q2_Forecast,2026-12-01,A6330,D07,R04,Corporate,13929.73,Professional fees
+Q2F-002796,2026_Q2_Forecast,2026-12-01,A6340,D08,R01,Corporate,18473.89,Recruiting
+Q2F-002797,2026_Q2_Forecast,2026-12-01,A6340,D08,R02,Corporate,12230.99,Recruiting
+Q2F-002798,2026_Q2_Forecast,2026-12-01,A6340,D08,R03,Corporate,19854.13,Recruiting
+Q2F-002799,2026_Q2_Forecast,2026-12-01,A6340,D08,R04,Corporate,5223.65,Recruiting
+Q2F-002800,2026_Q2_Forecast,2026-12-01,A6350,D07,R01,Corporate,24631.86,Corporate travel and entertainment
+Q2F-002801,2026_Q2_Forecast,2026-12-01,A6350,D07,R02,Corporate,16307.99,Corporate travel and entertainment
+Q2F-002802,2026_Q2_Forecast,2026-12-01,A6350,D07,R03,Corporate,26472.17,Corporate travel and entertainment
+Q2F-002803,2026_Q2_Forecast,2026-12-01,A6350,D07,R04,Corporate,6964.87,Corporate travel and entertainment
+Q2F-002804,2026_Q2_Forecast,2026-12-01,A6360,D07,R01,Corporate,18473.89,Bad debt expense
+Q2F-002805,2026_Q2_Forecast,2026-12-01,A6360,D07,R02,Corporate,12230.99,Bad debt expense
+Q2F-002806,2026_Q2_Forecast,2026-12-01,A6360,D07,R03,Corporate,19854.13,Bad debt expense
+Q2F-002807,2026_Q2_Forecast,2026-12-01,A6360,D07,R04,Corporate,5223.65,Bad debt expense
+Q2F-002808,2026_Q2_Forecast,2026-12-01,A6370,D10,R02,Corporate,224628.18,Depreciation and amortization

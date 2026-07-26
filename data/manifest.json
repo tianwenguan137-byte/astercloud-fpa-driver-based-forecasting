@@ -1,0 +1,33 @@
+{
+  "project": "AsterCloud Driver-Based Forecasting & Scenario Planning",
+  "company": "AsterCloud Solutions Inc. (fictional)",
+  "generated_at": "2026-07-26T20:55:54.904Z",
+  "as_of_date": "2026-06-30",
+  "forecast_horizon": "2026-07-01 through 2027-12-01",
+  "random_seed": 20260726,
+  "csv_sha1": "0baebc6c23d47837f13ebb0bebf48ea65c8c1eaf",
+  "row_counts": {
+    "dim_date_month": 36,
+    "dim_region": 4,
+    "dim_segment": 3,
+    "dim_department": 12,
+    "dim_account": 23,
+    "dim_scenario": 3,
+    "fact_actual_arr_monthly": 216,
+    "fact_actual_pnl_monthly": 2322,
+    "fact_actual_workforce_monthly": 792,
+    "fact_actual_services_monthly": 384,
+    "fact_actual_cash_monthly": 18,
+    "fact_current_forecast_pnl_monthly": 486,
+    "scenario_assumptions": 93,
+    "subscription_segment_assumptions": 3,
+    "forecast_subscription_pipeline": 216,
+    "services_opening_backlog": 16,
+    "services_pipeline_monthly": 288,
+    "hiring_plan_monthly": 64,
+    "monthly_operating_drivers": 18,
+    "sensitivity_driver_grid": 15,
+    "business_events": 5,
+    "model_sources": 5
+  }
+}

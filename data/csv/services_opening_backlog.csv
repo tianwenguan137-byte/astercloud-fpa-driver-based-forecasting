@@ -1,0 +1,17 @@
+as_of_month,region_id,project_type,opening_backlog_usd
+2026-06-01,R01,Implementation,1126377.43
+2026-06-01,R01,Optimization,376298.65
+2026-06-01,R01,Training,54267.78
+2026-06-01,R01,Managed Services,489966.14
+2026-06-01,R02,Implementation,900566.92
+2026-06-01,R02,Optimization,295165.4
+2026-06-01,R02,Training,42774.46
+2026-06-01,R02,Managed Services,401136.53
+2026-06-01,R03,Implementation,1311334.99
+2026-06-01,R03,Optimization,427801.59
+2026-06-01,R03,Training,59890.91
+2026-06-01,R03,Managed Services,604580.3
+2026-06-01,R04,Implementation,461186.32
+2026-06-01,R04,Optimization,148248.13
+2026-06-01,R04,Training,22354.9
+2026-06-01,R04,Managed Services,196493.57
