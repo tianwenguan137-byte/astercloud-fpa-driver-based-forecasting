@@ -1,0 +1,13 @@
+*.sql linguist-language=SQL
+sql/** linguist-detectable=true
+
+scripts/*.mjs linguist-vendored=true
+scripts/*.sh linguist-vendored=true
+
+data/**/*.csv linguist-generated=true
+data/**/*.sqlite linguist-generated=true
+data/manifest.json linguist-generated=true
+
+assets/*.png linguist-generated=true
+deliverables/*.xlsx linguist-generated=true
+work/** linguist-generated=true
